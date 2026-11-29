@@ -2,13 +2,15 @@ POSTS = [
 dict(id="2026-11-30_1", slot="2026-11-30 11:00", style="table",
  url="https://www.mof.gov.sg/news-resources/newsroom/government-will-grant-one-off-property-tax-rebate-for-all-owner-occupied-residential-properties-in-2027/",
  hook="Your 2027 property tax bill is on its way. Will you pay more?",
- body="""What changed: the government will give a one off rebate on the 2027 bill for homes you live in. HDB flats get 15%. Private homes get 10%, capped at $100. It comes off your bill automatically.
+ body="""Many owners see a higher bill and wonder why.
+
+What changed: the government will give a one off rebate on the 2027 bill for homes you live in. HDB flats get 15%. Private homes get 10%, capped at $100. It comes off your bill automatically.
 
 Even after the rebate, most 3 room and bigger HDB owners will pay about $2 to $4 more a month, as HDB annual values were updated to current rents. Most private owners pay about $6 more a month. 1 and 2 room flats still pay nothing.
 
-Bills go out by December and are due by 31 January 2027. GIRO lets you spread it over up to 12 months, interest free.
+Bills go out by December and are due by 31 January 2027. GIRO lets you spread it over up to 12 months.
 
-Property tax is a holding cost few plan for. Deciding whether to keep, rent out or sell, send me your property type and I will show you your full yearly holding cost."""),
+Property tax is a holding cost few plan for. Deciding whether to keep, rent out or sell? Send me your property type and I will show you your full yearly holding cost."""),
 
 dict(id="2026-12-01_1", slot="2026-12-01 11:00", style="chart",
  url="https://www.99.co/singapore/insider/condo-resale-prices/",
