@@ -1,0 +1,28 @@
+import json
+S = {
+"2026-11-30_1": {"style":"table","tag":"OWNERS · PROPERTY TAX","hook":"Your 2027 property tax bill: <em>what the rebate covers</em>",
+ "columns":["Home","2027 rebate","After the rebate"],"highlight_col":1,
+ "rows":[["1 and 2 room HDB","Not needed","Still no property tax"],["3 room and bigger HDB","15%","About $2 to $4 more a month"],["Private home","10%, up to $100","About $6 more a month for most"],["Bill and due date","By December","Pay by 31 Jan 2027"]],
+ "take":"The rebate is automatic. GIRO lets you spread it over up to 12 months.","sources":"Sources: MOF, IRAS (23 Nov 2026)"},
+"2026-12-01_1": {"style":"chart","tag":"MARKET UPDATE · RESALE CONDOS","hook":"Resale condo prices hit <em>a record in October</em>",
+ "chart":{"type":"bar","labels":["Suburbs (OCR)","City fringe (RCR)","City centre (CCR)"],"series":[{"name":"Resale condo prices, October vs September","values":[0.4,0.8,3.6],"color":"#e8b84a"}],"unit":"%","dp":1,"highlight":2,"labelAll":True,"min":0},
+ "take":"Prices rose 1.3% overall, yet only about 987 units changed hands. Buyers are choosy.","sources":"Sources: SRX and 99.co data via 99.co, AsiaOne"},
+"2026-12-02_1": {"style":"map","tag":"MARKET UPDATE · LAND SALES","hook":"Two new condo sites, <em>about 915 homes</em>",
+ "map":{"height":440,"areas":[{"name":"OCR","x":50,"y":54,"rx":45,"ry":44,"color":"rgba(111,182,217,.06)","stroke":"rgba(111,182,217,.5)"},{"name":"RCR","x":50,"y":54,"rx":29,"ry":30},{"name":"CCR","x":50,"y":54,"rx":12,"ry":13,"color":"rgba(232,194,122,.18)"}],
+  "pins":[{"x":30,"y":42,"label":"De Souza Avenue · about 410 homes","lx":-60,"ly":-70},{"x":64,"y":62,"label":"Tanjong Rhu Close · about 505 homes","lx":-40,"ly":96}]},
+ "take":"Tenders close 26 Jan and 2 Feb 2027. The winning bids hint at future launch prices nearby.","sources":"Schematic, not to scale. Sources: EdgeProp, Stacked"},
+"2026-12-03_1": {"style":"mythfact","tag":"BUYER INSIGHT · UNIT SIZE","hook":"3 bedders rose <em>about 50% in 10 years.</em> 1 bedders?",
+ "myth":"A 1 bedder is the cheaper entry, so it should grow just as well as a bigger unit.",
+ "fact":"Median resale 3 bedders went from about $1.39M to $2.09M in a decade. Median 1 bedders went from about $880K to $900K.",
+ "take":"Who will buy from you later matters more than the entry price.","sources":"Source: Stacked Homes analysis of URA data (one source)"},
+"2026-12-04_1": {"style":"card","tag":"UPGRADER INSIGHT · QUEENSTOWN","hook":"5 room flat to condo in Queenstown: <em>the gap is about $940K</em>",
+ "stats":[{"num":"$1.26M","dir":"gold","label":"Median 5 room or<br>executive resale"},{"num":"$2.2M","dir":"up","label":"Median 1,000 to 1,399 sq ft<br>resale condo"}],
+ "take":"About 75% more, the smallest gap of 24 HDB towns studied.","sources":"Source: Stacked Homes, 12 months to 15 Nov 2026 (one source)"},
+"2026-12-05_1": {"style":"card","video":True,"tag":"MARKET UPDATE · PASIR RIS","hook":"A new <em>seaside neighbourhood</em> is planned in Pasir Ris",
+ "stats":[{"num":"13 ha","dir":"gold","label":"Of nature kept, incl.<br>8 ha coastal habitat"},{"num":"15 m","dir":"up","label":"Wide park along<br>Sungei Loyang"}],
+ "take":"Public and private homes along Pasir Ris Drive 4. More choice for buyers in the east.","sources":"Sources: EdgeProp, AsiaOne, Malay Mail"},
+"2026-12-06_1": {"style":"timeline","tag":"MARKET UPDATE · HDB RESALE","hook":"Clementi's 4 room record, <em>from a lower floor</em>",
+ "steps":[{"when":"Jan 2026","what":"$1.35M, 40th to 42nd floor"},{"when":"Aug 2026","what":"$1,355,888, 37th to 39th floor"},{"when":"Nov 2026","what":"About $1.38M, 28th to 30th floor","on":True},{"when":"2027","what":"About 18,900 flats reach MOP islandwide"}],
+ "take":"Lease, layout and condition can matter as much as floor. Price on real comparables.","sources":"Sources: Stacked, 99.co, Realion via EdgeProp"},
+}
+for k,v in S.items(): json.dump(v,open(k+'.json','w'),ensure_ascii=False)

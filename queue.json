@@ -1629,6 +1629,30 @@
    "slot": "2026-12-14 18:00",
    "status": "script_pending_approval",
    "script": "scripts/batchG.md"
+  },
+  {
+   "id": "v136",
+   "status": "idea",
+   "title": "Record high. Fewer buyers.",
+   "pillar": "market",
+   "script": "scripts/news_2026-11-29.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
+  },
+  {
+   "id": "v137",
+   "status": "idea",
+   "title": "700,000 dollars more. Or 20,000.",
+   "pillar": "market",
+   "script": "scripts/news_2026-11-29.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
+  },
+  {
+   "id": "v138",
+   "status": "idea",
+   "title": "940,000 dollars to upgrade",
+   "pillar": "upgrader",
+   "script": "scripts/news_2026-11-29.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
   }
  ],
  "cta_system": {
