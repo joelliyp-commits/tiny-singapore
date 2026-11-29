@@ -72,7 +72,9 @@ If you own in Pasir Ris or plan to buy in the east, your timing matters more tha
 dict(id="2026-12-06_1", slot="2026-12-06 11:00", style="timeline",
  url="https://stackedhomes.com/clementi-crest-4-room-flat-sets-1-38m-record-at-1379-psf/",
  hook="A Clementi 4 room flat set a town record of about $1.38 million, from a lower floor. Is floor still king?",
- body="""What happened: in November, a 4 room flat on the 28th to 30th floor at Clementi Avenue 3 sold for about $1.38 million, about $1,379 psf. The previous Clementi record, $1,355,888 in August, came from nine floors higher in the next block. The project reached MOP in 2025 and has about 94 years of lease left.
+ body="""Many sellers believe only the highest floor can set a record.
+
+What happened: in November, a 4 room flat on the 28th to 30th floor at Clementi Avenue 3 sold for about $1.38 million, about $1,379 psf. The previous Clementi record, $1,355,888 in August, came from nine floors higher in the next block. The project reached MOP in 2025 and has about 94 years of lease left.
 
 The insight: buyers pay for the whole package. Lease, layout, view and condition can matter as much as floor.
 
