@@ -1632,27 +1632,121 @@
   },
   {
    "id": "v136",
-   "status": "idea",
+   "status": "script_pending_approval",
    "title": "Record high. Fewer buyers.",
    "pillar": "market",
-   "script": "scripts/news_2026-11-29.md",
-   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
+   "script": "scripts/batchH.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
+   "batch": "H",
+   "slot": "2026-12-15 18:00"
   },
   {
    "id": "v137",
-   "status": "idea",
+   "status": "script_pending_approval",
    "title": "700,000 dollars more. Or 20,000.",
    "pillar": "market",
-   "script": "scripts/news_2026-11-29.md",
-   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
+   "script": "scripts/batchH.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
+   "batch": "H",
+   "slot": "2026-12-17 18:00"
   },
   {
    "id": "v138",
-   "status": "idea",
+   "status": "script_pending_approval",
    "title": "940,000 dollars to upgrade",
    "pillar": "upgrader",
-   "script": "scripts/news_2026-11-29.md",
-   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)"
+   "script": "scripts/batchH.md",
+   "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
+   "batch": "H",
+   "slot": "2026-12-16 18:00"
+  },
+  {
+   "id": "v139",
+   "title": "Stamp duty on 1.8 million: 59,600",
+   "batch": "H",
+   "slot": "2026-12-18 18:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v140",
+   "title": "You don't pay it all at once",
+   "batch": "H",
+   "slot": "2026-12-16 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v141",
+   "title": "Your age can cut your loan to 55%",
+   "batch": "H",
+   "slot": "2026-12-17 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v142",
+   "title": "Your first condo: the cash you really need",
+   "batch": "H",
+   "slot": "2026-12-15 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v143",
+   "title": "Downgrading? The 15 month wait is gone",
+   "batch": "H",
+   "slot": "2026-12-18 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v144",
+   "title": "Using CPF for your HDB loan?",
+   "batch": "H",
+   "slot": "2026-12-20 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v145",
+   "title": "Refinancing: check the fine print",
+   "batch": "H",
+   "slot": "2026-12-21 18:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v146",
+   "title": "MOP first, condo later",
+   "batch": "H",
+   "slot": "2026-12-19 18:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v147",
+   "title": "Renting out? Your interest counts",
+   "batch": "H",
+   "slot": "2026-12-20 18:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v148",
+   "title": "6 months of buffer",
+   "batch": "H",
+   "slot": "2026-12-21 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
+  },
+  {
+   "id": "v149",
+   "title": "Above valuation? That's cash",
+   "batch": "H",
+   "slot": "2026-12-19 14:00",
+   "status": "script_pending_approval",
+   "script": "scripts/batchH.md"
   }
  ],
  "cta_system": {
