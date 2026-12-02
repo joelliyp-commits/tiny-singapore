@@ -1,0 +1,208 @@
+{
+ "id": "v113",
+ "motion": true,
+ "title": "Fixed rates jumped.\n*Lock in now?*",
+ "pill": "RATES",
+ "source": "Cashew via EdgeProp; PropertyNet",
+ "caption": "Some fixed home loan rates rose by up to 0.77 points since September. Repricing next month? 🏦\n\nFixed is now above floating. On a $1M loan, 1.9% instead of 1.4% is about $240 more a month. Floating is cheaper today but moves with SORA. Fixed costs more but stays put.\n\nCheck when your lock in ends and how long you'll hold the loan. That decides which one fits.\n\nNot sure if you're on track? Comment CHECK 👇\n\nRates as reported in November 2026. Not financial advice.",
+ "hashtags": "#homeloan #sora #mortgage #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "+0.77%"
+   },
+   "say": "0.77 percent. That's how much some fixed home loan rates rose since September, and you're repricing next month.",
+   "cap": "fixed rates up *0.77%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Fixed rates",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "up to 0.77% higher",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "repricing soon?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "FIXED?"
+   },
+   "say": "Here's how to choose between fixed and floating in under a minute.",
+   "cap": "fixed or floating, *in a minute*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Fixed or floating?",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "decide in a minute",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     3945,
+     4190
+    ],
+    "labels": [
+     "1.4%",
+     "1.9%"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Fixed is now above floating. On a 1 million dollar loan, 1.9 percent instead of 1.4 percent costs about 240 dollars more a month.",
+   "cap": "about *$240 more* a month",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1M loan",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "≈ $240 more a month",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "tpl": "wave",
+   "p": {
+    "n": "SORA"
+   },
+   "say": "Floating is cheaper today but moves with SORA. Fixed costs more but stays put.",
+   "cap": "floating *moves*, fixed *stays put*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Floating: moves with SORA",
+     "x": 540,
+     "y": 350,
+     "s": 84,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Fixed: stays put",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "LOCK IN"
+   },
+   "say": "Check when your lock in ends and how long you'll hold the loan. That decides which one fits.",
+   "cap": "check your *lock in* and holding time",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "When does lock in end?",
+     "x": 540,
+     "y": 350,
+     "s": 88,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "how long will you hold?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Rates as reported Nov 2026. Not financial advice",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

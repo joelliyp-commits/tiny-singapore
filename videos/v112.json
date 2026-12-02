@@ -1,0 +1,214 @@
+{
+ "id": "v112",
+ "motion": true,
+ "title": "14,800 new homes.\n*Will prices drop?*",
+ "pill": "SUPPLY",
+ "source": "Realion via The Straits Times",
+ "caption": "14,800 new private homes are coming, the most since 2013. So should you wait for prices to fall? 🏗️\n\nAnalysts still expect prices to rise about 3 to 5% next year. About 15,000 HDB flats reach MOP in 2027, and many of those owners will look at the same launches. More supply means more choice, not a lower price.\n\nSet your budget and your exit before the first showflat.\n\nComment your flat type and town 👇\n\nSource: Realion research via The Straits Times. Forecasts can change.",
+ "hashtags": "#newlaunch #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "township",
+   "p": {
+    "stage": 3
+   },
+   "say": "14,800 new private homes are coming, the most since 2013. So you decide to wait for prices to fall.",
+   "cap": "*14,800* new homes. wait?",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "14,800 new homes",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "most since 2013",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "so you wait?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WAIT?"
+   },
+   "say": "Here's why more supply may not mean a discount, and what to do instead.",
+   "cap": "more supply, *no discount?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "More supply",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "may not mean a discount",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "wave",
+   "p": {
+    "n": "+3 TO 5%"
+   },
+   "say": "Analysts still expect prices to rise about 3 to 5 percent next year.",
+   "cap": "forecast: *up 3 to 5%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Next year forecast",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "up about 3 to 5%",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "dominoes",
+   "p": {
+    "labels": [
+     "HDB",
+     "MOP",
+     "CONDO"
+    ],
+    "fall": true,
+    "q": false
+   },
+   "say": "About 15,000 HDB flats reach their MOP in 2027, and many of those owners will be looking at the same launches.",
+   "cap": "*15,000 flats* reach MOP in 2027",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "15,000 flats hit MOP",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "in 2027",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "MORE CHOICE",
+    "b": "NOT CHEAPER",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "More supply means more choice, not a lower price. Set your budget and your exit before you walk into the first showflat.",
+   "cap": "set your *budget and exit* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "More choice",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "not a lower price",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "set budget + exit",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "COMMENT",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Forecasts can change",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

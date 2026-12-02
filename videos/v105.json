@@ -1,0 +1,272 @@
+{
+ "id": "v105",
+ "motion": true,
+ "title": "Prime is only\n*19% more*",
+ "pill": "CONDO",
+ "source": "Stacked Homes; Cushman & Wakefield via BT",
+ "caption": "Prime condos now cost only about 19% more than city fringe, the smallest gap since 1998. A bargain? 🏙️\n\nFive years ago the gap was 36%. In 2007, 64%. But last quarter, nearly 1 in 5 prime resales still made a loss.\n\nCompare both on entry price, holding period, rental demand and who your next buyer will be.\n\nComment WHY for the one question to ask 👇\n\nSources: Stacked Homes; Cushman & Wakefield via The Business Times.",
+ "hashtags": "#condo #ccr #rcr #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "condo",
+     "label": "PRIME",
+     "price": "+19%"
+    },
+    "r": {
+     "type": "condo",
+     "label": "FRINGE",
+     "price": "BASE"
+    }
+   },
+   "say": "Prime condos now cost only 19% more than city fringe, the smallest gap since 1998. So prime suddenly looks like a bargain.",
+   "cap": "only *19% more*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Prime vs fringe",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "only 19% more",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "a bargain?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "4 CHECKS"
+   },
+   "say": "Here's what that gap doesn't tell you, and the 4 checks to run instead.",
+   "cap": "what the gap *doesn't tell you*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What the gap hides",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and 4 checks instead",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     64,
+     36,
+     19
+    ],
+    "labels": [
+     "2007",
+     "2021",
+     "2026"
+    ],
+    "cols": [
+     2908253,
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Five years ago the gap was 36%. In 2007, it was 64%.",
+   "cap": "*64%*, then *36%*, now *19%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Gap: 64% → 36% → 19%",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "smallest since 1998",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "1 IN 5",
+    "bld": "condo",
+    "dir": "down"
+   },
+   "say": "But last quarter, nearly 1 in 5 prime resales still made a loss.",
+   "cap": "*1 in 5* prime resales lost money",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Last quarter",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "1 in 5 sold at a loss",
+     "x": 540,
+     "y": 480,
+     "s": 92,
+     "c": "red",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "PRIME",
+    "b": "FRINGE",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "Compare both on entry price, holding period, rental demand and who your next buyer will be.",
+   "cap": "compare *4 things*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Entry price",
+     "x": 540,
+     "y": 320,
+     "s": 84,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Holding period",
+     "x": 540,
+     "y": 420,
+     "s": 84,
+     "c": "ink",
+     "at": 1.2
+    },
+    {
+     "k": "t",
+     "t": "Rental demand",
+     "x": 540,
+     "y": 520,
+     "s": 84,
+     "c": "ink",
+     "at": 2.4
+    },
+    {
+     "k": "t",
+     "t": "Next buyer",
+     "x": 540,
+     "y": 620,
+     "s": 84,
+     "c": "red",
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "WHY",
+    "bld": "hdb"
+   },
+   "say": "Before you commit, ask yourself one question. Comment WHY if you want it.",
+   "cap": "comment *WHY*",
+   "stat": "Sources: Stacked Homes; C&W via BT",
+   "draw": [
+    {
+     "k": "t",
+     "t": "One question",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment WHY",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

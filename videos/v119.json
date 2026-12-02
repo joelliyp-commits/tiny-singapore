@@ -1,0 +1,219 @@
+{
+ "id": "v119",
+ "motion": true,
+ "title": "The bank values it\n*$20,000 lower*",
+ "pill": "LOANS",
+ "source": "Computed illustration",
+ "caption": "The bank just valued your $700,000 condo at $680,000. Here's what that gap costs you 🏦\n\nYour loan is 75% of the valuation: $510,000, not $525,000. That's $15,000 more upfront. And the $20,000 above valuation can't come from CPF. It's cash.\n\nBefore you pay the option fee, ask your banker for an indicative valuation.\n\nSave this before your next viewing 👇\n\nIllustration. 75% LTV, first loan. CPF rules apply.",
+ "hashtags": "#homeloan #valuation #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "$680K"
+   },
+   "say": "The bank just valued your 700,000 dollar condo at 680,000.",
+   "cap": "valued at *$680K*, not $700K",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "You pay $700K",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Bank values $680K",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "gap: $20,000",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE GAP"
+   },
+   "say": "Here's what that 20,000 dollar gap really costs you, and how to catch it before you pay a cent.",
+   "cap": "what the *gap* really costs",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What it costs you",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and how to catch it",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     525,
+     510
+    ],
+    "labels": [
+     "EXPECTED",
+     "ACTUAL"
+    ],
+    "cols": [
+     14710863,
+     2908253
+    ]
+   },
+   "say": "Your loan is 75% of the valuation, so 510,000, not 525,000. That's 15,000 dollars more upfront.",
+   "cap": "loan *$510K*, not $525K: *$15K more*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "75% of $680K = $510K",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$15,000 more upfront",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "NO CPF",
+    "label": "CPF"
+   },
+   "say": "And the 20,000 above valuation can't come from CPF. It's cash.",
+   "cap": "the $20K gap is *cash only*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$20,000 above value",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "cash, not CPF",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    },
+    {
+     "k": "o",
+     "x": 540,
+     "y": 445,
+     "w": 560,
+     "h": 140,
+     "c": "red",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "VALUATION"
+   },
+   "say": "Before you pay the option fee, ask your banker for an indicative valuation.",
+   "cap": "ask for an *indicative valuation*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Before the option fee",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "ask for a valuation",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "hdb"
+   },
+   "say": "Save this before your next viewing.",
+   "cap": "*save this*",
+   "stat": "Illustration. 75% LTV, first loan",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you view",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

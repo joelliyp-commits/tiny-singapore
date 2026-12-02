@@ -1,0 +1,211 @@
+{
+ "id": "v121",
+ "motion": true,
+ "title": "Sell and buy HDB:\n*the right order*",
+ "pill": "HDB",
+ "source": "HDB resale process",
+ "caption": "Selling your flat and buying the next one? Here's the order that stops you getting stuck 🏠\n\n1. Register your intent to sell, then wait 7 days before you grant an option.\n2. Your buyer needs a valid HFE letter.\n3. Option fee up to $1,000, and 21 days to exercise.\n4. Completion takes about 2 months after the resale application.\n\nLine up your next home's timeline before you grant the option.\n\nSend this to the person you're buying with 👇\n\nHDB resale process. Timelines vary.",
+ "hashtags": "#hdb #hdbresale #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "SELL",
+    "b": "BUY",
+    "l": "hdb",
+    "r": "hdb"
+   },
+   "say": "You want to sell your flat and buy the next one, and you're scared of being left with no home in between.",
+   "cap": "sell and buy, *no home in between?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sell, then buy?",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "no home in between?",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE ORDER"
+   },
+   "say": "Here's the order that stops you getting stuck.",
+   "cap": "the order that *stops you getting stuck*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The right order",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "so you never get stuck",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "7 DAYS"
+   },
+   "say": "As the seller, register your intent to sell, then wait 7 days before you grant an option. Your buyer needs a valid HFE letter first.",
+   "cap": "intent to sell, then *7 days*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "1. Intent to sell",
+     "x": 150,
+     "y": 320,
+     "s": 88,
+     "c": "ink",
+     "at": 0.1,
+     "al": "start"
+    },
+    {
+     "k": "t",
+     "t": "2. Wait 7 days",
+     "x": 150,
+     "y": 440,
+     "s": 88,
+     "c": "teal",
+     "at": 2.2,
+     "al": "start"
+    },
+    {
+     "k": "t",
+     "t": "3. Buyer has HFE",
+     "x": 150,
+     "y": 560,
+     "s": 88,
+     "c": "ink",
+     "at": 4.6,
+     "al": "start"
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "21 DAYS"
+   },
+   "say": "They pay an option fee of up to 1,000 dollars and have 21 days to exercise. After that, completion takes about 2 months.",
+   "cap": "option fee *$1,000*, *21 days*, then *2 months*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Option fee ≤ $1,000",
+     "x": 540,
+     "y": 320,
+     "s": 84,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "21 days to exercise",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "teal",
+     "at": 2.0
+    },
+    {
+     "k": "t",
+     "t": "about 2 months to complete",
+     "x": 540,
+     "y": 560,
+     "s": 76,
+     "c": "ink",
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "PLAN IT"
+   },
+   "say": "Line up your next home's timeline before you grant the option.",
+   "cap": "plan your *next home first*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Plan your next home",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you grant the option",
+     "x": 540,
+     "y": 480,
+     "s": 76,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SEND THIS",
+    "bld": "hdb"
+   },
+   "say": "Send this to the person you're buying with.",
+   "cap": "*send this* to your partner",
+   "stat": "HDB resale process. Timelines vary",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Send this to",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "your co-buyer",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

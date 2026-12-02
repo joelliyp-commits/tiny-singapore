@@ -1,0 +1,234 @@
+{
+ "id": "v114",
+ "motion": true,
+ "title": "40 applicants.\n*1 flat.*",
+ "pill": "BTO",
+ "source": "The Straits Times; Stacked Homes; Uchify",
+ "caption": "A second timer, and more than 40 families applied for the same Toa Payoh 4 room as you? 🏢\n\nNovember's round drew about 35,600 applicants for 7,964 flats, the busiest since 2022. Yet in Sembawang, there were more flats than first timer applicants. Demand is uneven across projects.\n\nBefore you apply, pick your backup: a less crowded project, or a resale flat that fits your budget.\n\nNot sure if you're on track? Comment CHECK 👇\n\nNovember 2026 BTO application rates as reported.",
+ "hashtags": "#bto #hdb #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "TOA PAYOH",
+     "price": "40+ : 1"
+    },
+    "r": {
+     "type": "hdb",
+     "label": "YOU",
+     "price": "2ND TIMER"
+    }
+   },
+   "say": "You're a second timer, and more than 40 families applied for the same Toa Payoh 4 room as you.",
+   "cap": "*40+ families*, one flat",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Second timer",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Toa Payoh 4 room",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "40+ per flat",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "PLAN B"
+   },
+   "say": "Here's how to make sure one failed ballot doesn't cost you 6 months.",
+   "cap": "don't lose *6 months*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "One failed ballot",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "= 6 months lost?",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     7964,
+     35600
+    ],
+    "labels": [
+     "FLATS",
+     "APPLICANTS"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "November's round drew about 35,600 applicants for 7,964 flats, the busiest since 2022.",
+   "cap": "*35,600* for *7,964* flats",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "35,600 applicants",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "7,964 flats",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "CROWDED",
+    "b": "SEMBAWANG",
+    "l": "hdb",
+    "r": "hdb"
+   },
+   "say": "Yet in Sembawang, there were more flats than first timer applicants. Demand is uneven across projects.",
+   "cap": "Sembawang: *more flats than applicants*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sembawang",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "more flats than applicants",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "dominoes",
+   "p": {
+    "labels": [
+     "BTO",
+     "BACKUP",
+     "RESALE"
+    ],
+    "fall": false,
+    "q": true
+   },
+   "say": "Before you apply, pick your backup: a less crowded project, or a resale flat that fits your budget.",
+   "cap": "pick your *backup* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Pick your backup",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "quieter project",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "or resale",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Nov 2026 BTO rates as reported",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

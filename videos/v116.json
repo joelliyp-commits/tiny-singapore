@@ -1,0 +1,222 @@
+{
+ "id": "v116",
+ "motion": true,
+ "title": "30% more to build.\n*Cheaper to buy?*",
+ "pill": "NEW LAUNCH",
+ "source": "JLL via EdgeProp; Property and Build Asia",
+ "caption": "Waiting for the 2027 launches to bring prices down? Building here now costs 30% more than in 2021 🏗️\n\nEveryday prices rose about 18% over the same period, and building costs are forecast to rise again next year. Land plus building cost sets the floor for a developer's price.\n\nShortlist the launches that fit your budget now, and check your exit before you buy.\n\nComment WHY 👇\n\nSource: JLL Global Construction Costs Index 2026.",
+ "hashtags": "#newlaunch #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "developer",
+   "p": {
+    "land": "+30% BUILD",
+    "sell": "2027",
+    "mult": "COST"
+   },
+   "say": "You're waiting for the 2027 launches to bring prices down. But building here now costs 30 percent more than in 2021.",
+   "cap": "build cost *up 30%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Waiting for 2027?",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "building costs",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "up 30% since 2021",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WAIT?"
+   },
+   "say": "Here's why that matters, and what to do instead of waiting.",
+   "cap": "what to do *instead of waiting*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Why it matters",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and what to do instead",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     18,
+     30
+    ],
+    "labels": [
+     "PRICES",
+     "BUILD"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Everyday prices rose about 18 percent over the same period, and building costs are forecast to rise again next year.",
+   "cap": "prices *+18%*, building *+30%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Everyday prices +18%",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "building costs +30%",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tower",
+   "p": {
+    "hl": {
+     "2": "g"
+    },
+    "tags": [
+     {
+      "f": 2,
+      "text": "FLOOR PRICE",
+      "col": "g",
+      "side": 1
+     }
+    ]
+   },
+   "say": "Land plus building cost sets the floor for a developer's price.",
+   "cap": "land + build = *price floor*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Land + build cost",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "= the price floor",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "SHORTLIST",
+    "b": "EXIT",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "Shortlist the launches that fit your budget now, and check your exit before you buy.",
+   "cap": "*shortlist now*, check your exit",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Shortlist what fits",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "check your exit",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "WHY",
+    "bld": "hdb"
+   },
+   "say": "Most people decide this wrongly. Comment WHY to see the mistake.",
+   "cap": "comment *WHY*",
+   "stat": "Source: JLL via EdgeProp",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The mistake?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment WHY",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

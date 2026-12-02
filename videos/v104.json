@@ -1,0 +1,249 @@
+{
+ "id": "v104",
+ "motion": true,
+ "title": "61 years left.\n*Still a record.*",
+ "pill": "HDB",
+ "source": "Stacked Homes; 99.co",
+ "caption": "$1.275 million for a Tampines flat with only 61 years left. Is your lease eating your value? 🏠\n\nIt's a new Tampines record for executive flats. The last record, in June, had about 68 years left. Buyers paid for space, a high floor and a mature town. But lease still decides how much CPF and loan your next buyer can use.\n\nBefore you list, work out who your next buyer is and how they'll finance it.\n\nComment your flat type and town 👇\n\nSources: Stacked Homes; 99.co.",
+ "hashtags": "#hdb #hdbresale #lease #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "61 YRS"
+   },
+   "say": "1.275 million dollars, for a Tampines flat with only 61 years left. And you thought your lease was eating your value.",
+   "cap": "*$1.275M* with *61 years* left",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.275 million",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "61 years left",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "a record",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WHY?"
+   },
+   "say": "Here's what buyers actually paid for, and the one check to do before you sell.",
+   "cap": "what buyers *really paid for*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What buyers paid for",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and one check to do",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tower",
+   "p": {
+    "hl": {
+     "10": "g"
+    },
+    "tags": [
+     {
+      "f": 10,
+      "text": "$1.275M",
+      "col": "g",
+      "side": 1
+     }
+    ]
+   },
+   "say": "It's a new Tampines record for executive flats. The last record, in June, had about 68 years left.",
+   "cap": "new record. June's had *68 years*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "New Tampines record",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "June: 68 years left",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SPACE · FLOOR",
+    "bld": "hdb"
+   },
+   "say": "Buyers paid for space, a high floor and a mature town.",
+   "cap": "*space*, *high floor*, *mature town*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Space",
+     "x": 540,
+     "y": 330,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "High floor",
+     "x": 540,
+     "y": 450,
+     "s": 96,
+     "c": "ink",
+     "at": 1.0
+    },
+    {
+     "k": "t",
+     "t": "Mature town",
+     "x": 540,
+     "y": 570,
+     "s": 96,
+     "c": "teal",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "LEASE",
+    "label": "CPF"
+   },
+   "say": "But lease still decides how much CPF and loan your next buyer can use.",
+   "cap": "lease decides your *buyer's CPF and loan*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Lease still decides",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "buyer's CPF + loan",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "NEXT BUYER",
+    "b": "FINANCING",
+    "l": "hdb",
+    "r": "hdb"
+   },
+   "say": "Before you list, work out who your next buyer is and how they'll finance it.",
+   "cap": "know your *next buyer*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Before you list",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "who buys, how they pay",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "COMMENT",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Sources: Stacked Homes; 99.co",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

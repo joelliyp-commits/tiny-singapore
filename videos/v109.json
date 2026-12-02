@@ -1,0 +1,213 @@
+{
+ "id": "v109",
+ "motion": true,
+ "title": "20% cheaper.\n*Still a loss?*",
+ "pill": "CONDO",
+ "source": "EdgeProp",
+ "caption": "Found a condo priced 20% below its neighbours? Is the risk already priced in? 🏢\n\nIn one estate, owners who bought near the 2008 peak sold this year at losses of up to 46%. A low entry price doesn't protect you if few people want to buy from you later.\n\nBefore you pay the option fee, find out who your next buyer is and what buyers like them recently paid.\n\nComment WHY 👇\n\nSource: EdgeProp, October 2026.",
+ "hashtags": "#condo #resale #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "-20%",
+    "bld": "condo",
+    "dir": "down"
+   },
+   "say": "You found a condo priced 20% below its neighbours, so the risk must already be priced in.",
+   "cap": "*20% cheaper*. safe?",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "20% below",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "its neighbours",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "risk priced in?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "SAFE?"
+   },
+   "say": "Here's how to check if cheap is actually safe.",
+   "cap": "is *cheap* actually *safe?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Is cheap",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "actually safe?",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     100,
+     54
+    ],
+    "labels": [
+     "BOUGHT",
+     "SOLD"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "In this estate, owners who bought near the 2008 peak sold this year at losses of up to 46%.",
+   "cap": "losses of up to *46%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Bought near 2008 peak",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "sold at up to 46% loss",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "LOW PRICE",
+    "b": "FEW BUYERS",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "A low entry price doesn't protect you if few people want to buy from you later.",
+   "cap": "low price, *few buyers later*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "A low entry price",
+     "x": 540,
+     "y": 350,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "won't save you without buyers",
+     "x": 540,
+     "y": 480,
+     "s": 72,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "NEXT BUYER"
+   },
+   "say": "Before you pay the option fee, find out who your next buyer is and what buyers like them recently paid.",
+   "cap": "find your *next buyer* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Who is your next buyer?",
+     "x": 540,
+     "y": 350,
+     "s": 84,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "what did they pay?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "WHY",
+    "bld": "hdb"
+   },
+   "say": "Most people decide this wrongly. Comment WHY to see the mistake.",
+   "cap": "comment *WHY*",
+   "stat": "Source: EdgeProp, Oct 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The mistake?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment WHY",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

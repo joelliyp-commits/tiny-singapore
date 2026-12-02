@@ -1,0 +1,227 @@
+{
+ "id": "v117",
+ "motion": true,
+ "title": "Your MOP starts\n*later than you think*",
+ "pill": "HDB",
+ "source": "HDB; Stacked Homes; EdgeProp",
+ "caption": "Collected your BTO keys in 2021 and planning to sell in 2026? Check one date first 🗓️\n\nMost flats have a 5 year minimum occupation period. It counts from key collection, not booking. For a resale flat, from completion. Plus and Prime flats need 10 years, and so do ECs on land sold from May 2026.\n\nCheck your exact MOP date on the HDB Flat Portal before you commit to your next home.\n\nUseful info? Follow for more 👇\n\nHDB rules.",
+ "hashtags": "#hdb #mop #bto #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "2021 → 2026"
+   },
+   "say": "You collected your BTO keys in 2021, so you're planning to sell in 2026.",
+   "cap": "keys in *2021*, sell in *2026?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Keys in 2021",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "sell in 2026?",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "ONE DATE"
+   },
+   "say": "Before you start viewing, here's the one date you must check.",
+   "cap": "the *one date* to check",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Before you view",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "check one date",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "5 YRS"
+   },
+   "say": "Most flats have a 5 year minimum occupation period. It counts from the day you collect your keys, not from booking.",
+   "cap": "*5 years* from *key collection*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "5 year MOP",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "from key collection",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "COMPLETION"
+   },
+   "say": "For a resale flat, it counts from completion.",
+   "cap": "resale: from *completion*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Resale flat",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "counts from completion",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "10 YEARS",
+    "bld": "bto"
+   },
+   "say": "Plus and Prime flats need 10 years, and so do ECs on land sold from May 2026.",
+   "cap": "Plus, Prime, new ECs: *10 years*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Plus and Prime",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "new ECs too",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "10 years",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "CHECK DATE"
+   },
+   "say": "Check your exact MOP date on the HDB Flat Portal before you commit to your next home.",
+   "cap": "check on the *HDB Flat Portal*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check your MOP date",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "on the HDB Flat Portal",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful info? Follow for more.",
+   "cap": "useful? *follow for more*",
+   "stat": "HDB rules",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful info?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

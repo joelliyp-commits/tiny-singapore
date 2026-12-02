@@ -1,0 +1,226 @@
+{
+ "id": "v108",
+ "motion": true,
+ "title": "4,300 flats.\n*Half are central.*",
+ "pill": "BTO",
+ "source": "EdgeProp; Goody Feed",
+ "caption": "4,300 new flats in February, and over half are in Bishan and Toa Payoh. Waiting for exactly this? 🏢\n\nCentral rounds often draw more than 3 applicants for every 4 room flat. Central flats may also come with longer conditions when you sell. And if the ballot fails, you've lost months.\n\nPut three paths side by side: this round, February, or resale. Compare key date, cost and how long you'll stay.\n\nComment your flat type and town 👇\n\nFigures from HDB's planned February 2027 launch, as reported.",
+ "hashtags": "#bto #hdb #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "FEB BTO"
+   },
+   "say": "4,300 new flats in February, and over half are in Bishan and Toa Payoh. You've been waiting for exactly this.",
+   "cap": "*4,300 flats*, over half central",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "4,300 flats in Feb",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "over half central",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "your chance?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WAIT?"
+   },
+   "say": "Before you hold out, here's how to tell if waiting is worth it.",
+   "cap": "is *waiting worth it?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Before you wait",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "is it worth it?",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "CENTRAL",
+     "price": "3+ PER FLAT"
+    },
+    "r": {
+     "type": "hdb",
+     "label": "OTHERS",
+     "price": "FEWER"
+    }
+   },
+   "say": "Central rounds often draw more than 3 applicants for every 4 room flat.",
+   "cap": "*3+ applicants* per flat",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Central 4 room",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "3+ applicants per flat",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "LONGER RULES"
+   },
+   "say": "Central flats may also come with longer conditions when you sell. And if the ballot fails, you've lost months.",
+   "cap": "*longer conditions*, and lost months",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Longer conditions",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "ballot fails? months lost",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "NOW / FEB",
+    "b": "RESALE",
+    "l": "hdb",
+    "r": "hdb"
+   },
+   "say": "Put three paths side by side: this round, February, or resale. Compare key date, cost and how long you'll stay.",
+   "cap": "compare *3 paths*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "This round",
+     "x": 540,
+     "y": 320,
+     "s": 88,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "February",
+     "x": 540,
+     "y": 430,
+     "s": 88,
+     "c": "teal",
+     "at": 1.2
+    },
+    {
+     "k": "t",
+     "t": "Resale",
+     "x": 540,
+     "y": 540,
+     "s": 88,
+     "c": "ink",
+     "at": 2.2
+    },
+    {
+     "k": "t",
+     "t": "key date · cost · stay",
+     "x": 540,
+     "y": 660,
+     "s": 72,
+     "c": "red",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "COMMENT",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "As reported. Check HDB for final figures",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

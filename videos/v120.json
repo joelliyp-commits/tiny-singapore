@@ -1,0 +1,255 @@
+{
+ "id": "v120",
+ "motion": true,
+ "title": "Resale condo:\n*$75,000 in two weeks*",
+ "pill": "CONDO",
+ "source": "IRAS; typical OTP terms",
+ "caption": "Found a $1.5M resale condo? Within about two weeks, $75,000 of your money is committed 🏢\n\n1. Option fee, usually 1%: $15,000.\n2. Exercise within about two weeks with another 4%: $60,000.\n3. Stamp duty within 14 days of exercising: $44,600.\n\nGet your loan approval in principle before you pay the option fee.\n\nSave this before your next viewing 👇\n\nTypical terms. Each OTP sets its own periods. IRAS BSD rates.",
+ "hashtags": "#condo #otp #stampduty #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "$75,000"
+   },
+   "say": "You've found a 1.5 million dollar resale condo. Within two weeks, 75,000 dollars of your money is committed.",
+   "cap": "*$75,000* in two weeks",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.5M resale condo",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "in two weeks",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "$75,000 committed",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE ORDER"
+   },
+   "say": "Here's the order to get it right, so you don't lose it.",
+   "cap": "the *right order*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the order right",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "so you don't lose it",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "2 WEEKS"
+   },
+   "say": "First, the option fee, usually 1%: 15,000 dollars. Then, within about two weeks, you exercise with another 4%: 60,000 dollars.",
+   "cap": "*1%* option, then *4%* to exercise",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Option fee 1%",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "= $15,000",
+     "x": 540,
+     "y": 420,
+     "s": 84,
+     "c": "teal",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "Exercise 4%",
+     "x": 540,
+     "y": 540,
+     "s": 90,
+     "c": "ink",
+     "at": 3.6
+    },
+    {
+     "k": "t",
+     "t": "= $60,000",
+     "x": 540,
+     "y": 640,
+     "s": 84,
+     "c": "teal",
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "14 DAYS"
+   },
+   "say": "Stamp duty is due within 14 days of exercising. On 1.5 million, that's 44,600 dollars.",
+   "cap": "stamp duty *$44,600* in 14 days",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Stamp duty in 14 days",
+     "x": 540,
+     "y": 350,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$44,600",
+     "x": 540,
+     "y": 480,
+     "s": 110,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "AIP FIRST"
+   },
+   "say": "Get your loan approval in principle before you pay the option fee. Without it, the 15,000 is at risk.",
+   "cap": "*loan approval* before the option fee",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Loan approval first",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before the option fee",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "or $15K at risk",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "hdb"
+   },
+   "say": "Save this before your next viewing.",
+   "cap": "*save this*",
+   "stat": "Typical terms. IRAS BSD",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you view",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

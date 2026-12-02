@@ -1,0 +1,236 @@
+{
+ "id": "v118",
+ "motion": true,
+ "title": "Decoupling:\n*the real costs*",
+ "pill": "DECOUPLE",
+ "source": "IRAS; CPF",
+ "caption": "Own a $1.6M condo with your spouse and want a second home? The extra stamp duty would be 20% 🏠\n\nSome couples decouple. The 3 real costs:\n1. Stamp duty on the half bought: on $800,000, that's $18,600.\n2. The selling spouse's CPF goes back to their account, with interest.\n3. The remaining owner takes over the whole loan on their own income.\n\nGet legal and tax advice first. IRAS can look closely at deals done mainly to avoid stamp duty.\n\nComment PLAN for the calculator 👇\n\nIllustration. Not legal or tax advice.",
+ "hashtags": "#decoupling #absd #stampduty #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "condo",
+     "label": "HOME 1",
+     "price": "$1.6M"
+    },
+    "r": {
+     "type": "condo",
+     "label": "HOME 2",
+     "price": "+20%"
+    }
+   },
+   "say": "You own a 1.6 million dollar condo with your spouse. A second home would cost you 20% extra stamp duty.",
+   "cap": "second home: *20% extra* stamp duty",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.6M condo, joint",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "second home?",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "20% extra duty",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "3 COSTS"
+   },
+   "say": "Some couples decouple. Here are the 3 real costs before you do.",
+   "cap": "decoupling: *3 real costs*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Decoupling?",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "3 real costs first",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$18,600"
+   },
+   "say": "One, the buying spouse pays stamp duty on the half. On 800,000 dollars, that's 18,600.",
+   "cap": "1. stamp duty: *$18,600*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "1. Stamp duty on half",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$800K → $18,600",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "REFUND",
+    "label": "CPF"
+   },
+   "say": "Two, the selling spouse's CPF goes back to their account, with interest.",
+   "cap": "2. *CPF refund* with interest",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "2. CPF goes back",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "with interest",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "ONE INCOME"
+   },
+   "say": "Three, the remaining owner takes over the whole loan on their own income.",
+   "cap": "3. *whole loan, one income*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "3. Whole loan",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "on one income",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "ADVICE"
+   },
+   "say": "Get legal and tax advice first. IRAS can look closely at deals done mainly to avoid stamp duty.",
+   "cap": "get *legal and tax advice*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Legal + tax advice first",
+     "x": 540,
+     "y": 350,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "IRAS may look closely",
+     "x": 540,
+     "y": 480,
+     "s": 80,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "PLAN",
+    "bld": "hdb"
+   },
+   "say": "Comment PLAN and we'll send you the calculator used in this video.",
+   "cap": "comment *PLAN*",
+   "stat": "Illustration. Not legal or tax advice",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the calculator",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment PLAN",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

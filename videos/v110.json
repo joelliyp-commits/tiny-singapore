@@ -1,0 +1,263 @@
+{
+ "id": "v110",
+ "motion": true,
+ "title": "238 flats over $1M.\n*Is yours one?*",
+ "pill": "HDB",
+ "source": "99.co; hdbinsights",
+ "caption": "238 HDB flats sold for over $1 million in one month. So yours must be worth more now? 🏠\n\nThe million dollar club grew from 201 to 209 to 238. But the average HDB price slipped 0.2%. Location, size, floor and lease decide which group you're in.\n\nIgnore the record. Pull the 5 recent sales most like yours, and plan your next home in the same move.\n\nComment your flat type and town 👇\n\nSource: 99.co October 2026 HDB flash.",
+ "hashtags": "#hdb #hdbresale #milliondollarhdb #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "tower",
+   "p": {
+    "hl": {
+     "9": "g"
+    },
+    "tags": [
+     {
+      "f": 9,
+      "text": "$1M+",
+      "col": "g",
+      "side": 1
+     }
+    ]
+   },
+   "say": "238 HDB flats sold for over 1 million dollars in one month. So yours must be worth more now.",
+   "cap": "*238 flats* over $1M",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "238 flats",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "over $1M in a month",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "yours too?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "REAL PRICE"
+   },
+   "say": "Here's how to find your real price, not the headline one.",
+   "cap": "your *real price*, not the headline",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Your real price",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "not the headline one",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     201,
+     209,
+     238
+    ],
+    "labels": [
+     "AUG",
+     "SEP",
+     "OCT"
+    ],
+    "cols": [
+     2908253,
+     2908253,
+     14710863
+    ]
+   },
+   "say": "The million dollar club grew from 201 to 209 to 238. But the average HDB price slipped 0.2%.",
+   "cap": "*201, 209, 238*. average *down 0.2%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "201 → 209 → 238",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "average: down 0.2%",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "red",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "5 COMPARABLES",
+    "bld": "hdb"
+   },
+   "say": "Location, size, floor and lease decide which group you're in. So ignore the record, and pull the 5 recent sales most like yours.",
+   "cap": "pull the *5 sales most like yours*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Location · size · floor",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "· lease",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "pull 5 like yours",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "SELL",
+    "b": "NEXT HOME",
+    "l": "hdb",
+    "r": "condo"
+   },
+   "say": "Price off those 5, and plan your next home in the same move.",
+   "cap": "plan your *next home* too",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Price off those 5",
+     "x": 540,
+     "y": 350,
+     "s": 96,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "plan your next home too",
+     "x": 540,
+     "y": 480,
+     "s": 88,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "COMMENT",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Source: 99.co Oct 2026 HDB flash",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}
