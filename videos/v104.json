@@ -218,7 +218,7 @@
   {
    "tpl": "tag",
    "p": {
-    "text": "COMMENT",
+    "text": "TELL US",
     "bld": "hdb"
    },
    "say": "Comment your flat type and town. We'll tell you which path fits you.",

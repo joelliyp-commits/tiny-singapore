@@ -156,46 +156,28 @@
    "draw": [
     {
      "k": "t",
-     "t": "This round",
+     "t": "Now, Feb or resale?",
      "x": 540,
-     "y": 320,
-     "s": 88,
+     "y": 350,
+     "s": 90,
      "c": "ink",
      "at": 0.1
     },
     {
      "k": "t",
-     "t": "February",
-     "x": 540,
-     "y": 430,
-     "s": 88,
-     "c": "teal",
-     "at": 1.2
-    },
-    {
-     "k": "t",
-     "t": "Resale",
-     "x": 540,
-     "y": 540,
-     "s": 88,
-     "c": "ink",
-     "at": 2.2
-    },
-    {
-     "k": "t",
      "t": "key date · cost · stay",
      "x": 540,
-     "y": 660,
-     "s": 72,
+     "y": 480,
+     "s": 84,
      "c": "red",
-     "at": 4.0
+     "at": 1.6
     }
    ]
   },
   {
    "tpl": "tag",
    "p": {
-    "text": "COMMENT",
+    "text": "TELL US",
     "bld": "hdb"
    },
    "say": "Comment your flat type and town. We'll tell you which path fits you.",

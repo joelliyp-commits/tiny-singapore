@@ -153,37 +153,28 @@
    "draw": [
     {
      "k": "t",
-     "t": "More choice",
+     "t": "More choice, not cheaper",
      "x": 540,
-     "y": 320,
-     "s": 90,
+     "y": 350,
+     "s": 84,
      "c": "ink",
      "at": 0.1
     },
     {
      "k": "t",
-     "t": "not a lower price",
-     "x": 540,
-     "y": 440,
-     "s": 84,
-     "c": "ink",
-     "at": 1.4
-    },
-    {
-     "k": "t",
      "t": "set budget + exit",
      "x": 540,
-     "y": 570,
-     "s": 92,
-     "c": "teal",
-     "at": 3.0
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
     }
    ]
   },
   {
    "tpl": "tag",
    "p": {
-    "text": "COMMENT",
+    "text": "TELL US",
     "bld": "hdb"
    },
    "say": "Comment your flat type and town. We'll tell you which path fits you.",

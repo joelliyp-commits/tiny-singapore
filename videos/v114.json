@@ -28,30 +28,21 @@
    "draw": [
     {
      "k": "t",
-     "t": "Second timer",
+     "t": "Toa Payoh 4 room",
      "x": 540,
-     "y": 320,
+     "y": 350,
      "s": 90,
      "c": "ink",
      "at": 0.1
     },
     {
      "k": "t",
-     "t": "Toa Payoh 4 room",
+     "t": "40+ applicants per flat",
      "x": 540,
-     "y": 440,
-     "s": 84,
-     "c": "ink",
-     "at": 1.4
-    },
-    {
-     "k": "t",
-     "t": "40+ per flat",
-     "x": 540,
-     "y": 570,
-     "s": 92,
+     "y": 480,
+     "s": 80,
      "c": "red",
-     "at": 3.0
+     "at": 1.6
     }
    ]
   },

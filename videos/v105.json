@@ -28,30 +28,21 @@
    "draw": [
     {
      "k": "t",
-     "t": "Prime vs fringe",
+     "t": "Prime: only 19% more",
      "x": 540,
-     "y": 320,
+     "y": 350,
      "s": 90,
      "c": "ink",
      "at": 0.1
     },
     {
      "k": "t",
-     "t": "only 19% more",
-     "x": 540,
-     "y": 440,
-     "s": 84,
-     "c": "ink",
-     "at": 1.4
-    },
-    {
-     "k": "t",
      "t": "a bargain?",
      "x": 540,
-     "y": 570,
-     "s": 92,
-     "c": "teal",
-     "at": 3.0
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
     }
    ]
   },
@@ -202,39 +193,21 @@
    "draw": [
     {
      "k": "t",
-     "t": "Entry price",
+     "t": "Entry price · holding",
      "x": 540,
-     "y": 320,
+     "y": 350,
      "s": 84,
      "c": "ink",
      "at": 0.1
     },
     {
      "k": "t",
-     "t": "Holding period",
+     "t": "rent · next buyer",
      "x": 540,
-     "y": 420,
-     "s": 84,
-     "c": "ink",
-     "at": 1.2
-    },
-    {
-     "k": "t",
-     "t": "Rental demand",
-     "x": 540,
-     "y": 520,
-     "s": 84,
-     "c": "ink",
-     "at": 2.4
-    },
-    {
-     "k": "t",
-     "t": "Next buyer",
-     "x": 540,
-     "y": 620,
+     "y": 480,
      "s": 84,
      "c": "red",
-     "at": 3.6
+     "at": 1.6
     }
    ]
   },

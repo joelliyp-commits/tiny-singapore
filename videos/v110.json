@@ -161,7 +161,7 @@
   {
    "tpl": "tag",
    "p": {
-    "text": "5 COMPARABLES",
+    "text": "COMPARE",
     "bld": "hdb"
    },
    "say": "Location, size, floor and lease decide which group you're in. So ignore the record, and pull the 5 recent sales most like yours.",
@@ -232,7 +232,7 @@
   {
    "tpl": "tag",
    "p": {
-    "text": "COMMENT",
+    "text": "TELL US",
     "bld": "hdb"
    },
    "say": "Comment your flat type and town. We'll tell you which path fits you.",
