@@ -1460,7 +1460,7 @@
    "slot": "2026-12-03 18:00",
    "platforms": {
     "tiktok": "scheduled",
-    "youtube": "pending",
+    "youtube": "scheduled",
     "instagram": "pending_decision"
    }
   },
@@ -1475,7 +1475,7 @@
    "slot": "2026-12-04 18:00",
    "platforms": {
     "tiktok": "scheduled",
-    "youtube": "pending",
+    "youtube": "scheduled",
     "instagram": "pending_decision"
    }
   },
@@ -1552,7 +1552,7 @@
    "script": "scripts/batchF.md",
    "platforms": {
     "tiktok": "scheduled",
-    "youtube": "pending",
+    "youtube": "scheduled",
     "instagram": "pending_decision"
    }
   },
@@ -1578,7 +1578,7 @@
    "script": "scripts/batchF.md",
    "platforms": {
     "tiktok": "scheduled",
-    "youtube": "pending",
+    "youtube": "scheduled",
     "instagram": "pending_decision"
    }
   },
