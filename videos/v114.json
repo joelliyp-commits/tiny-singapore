@@ -14,12 +14,12 @@
     "l": {
      "type": "hdb",
      "label": "TOA PAYOH",
-     "price": "40+ : 1"
+     "price": "40+"
     },
     "r": {
      "type": "hdb",
      "label": "YOU",
-     "price": "2ND TIMER"
+     "price": "1 FLAT"
     }
    },
    "say": "You're a second timer, and more than 40 families applied for the same Toa Payoh 4 room as you.",
@@ -30,7 +30,7 @@
      "k": "t",
      "t": "Toa Payoh 4 room",
      "x": 540,
-     "y": 350,
+     "y": 300,
      "s": 90,
      "c": "ink",
      "at": 0.1
@@ -39,7 +39,7 @@
      "k": "t",
      "t": "40+ applicants per flat",
      "x": 540,
-     "y": 480,
+     "y": 410,
      "s": 80,
      "c": "red",
      "at": 1.6
