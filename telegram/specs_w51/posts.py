@@ -32,7 +32,7 @@ dict(id="2026-12-17_1", slot="2026-12-17 11:00", style="carousel", media=[RAW+f"
 
 What changes for projects launched from 31 December: plans must show where the air con condensers, refuse chute chambers and ventilation shafts sit. Developers must build to the plans shown before you pay the booking fee, and most later changes need your consent. Their CONQUAS track record must be disclosed upfront. Your defects period and maintenance fees start 35 days after the TOP notice, up from 15 days, unless you collect the keys earlier. If a major plan change leads you to cancel, costs such as loan charges and legal fees are reimbursed, capped at 5% of the price.
 
-The insight: fewer surprises, but it still will not pick the right unit for you.
+The insight: the new rules cut surprises. They do not pick your unit for you.
 
 Comparing 2027 launches? Send me your shortlist and I will go through the plans with you."""),
 ]
