@@ -1875,6 +1875,30 @@
    "pillar": "policy",
    "script": "scripts/news_2026-12-13.md",
    "from_": "Weekly pack 13 Dec 2026"
+  },
+  {
+   "id": "v156",
+   "status": "idea",
+   "title": "One bid. Half the land price.",
+   "pillar": "market",
+   "script": "scripts/news_2026-12-20.md",
+   "from_": "Weekly pack 20 Dec 2026"
+  },
+  {
+   "id": "v157",
+   "status": "idea",
+   "title": "388 sold. Zero launches.",
+   "pillar": "market",
+   "script": "scripts/news_2026-12-20.md",
+   "from_": "Weekly pack 20 Dec 2026"
+  },
+  {
+   "id": "v158",
+   "status": "idea",
+   "title": "80% is now 70%.",
+   "pillar": "policy",
+   "script": "scripts/news_2026-12-20.md",
+   "from_": "Weekly pack 20 Dec 2026"
   }
  ],
  "cta_system": {
