@@ -1,0 +1,230 @@
+{
+ "id": "v135",
+ "motion": true,
+ "title": "Joint tenancy or\n*tenancy in common?*",
+ "pill": "LEGAL",
+ "source": "General information",
+ "caption": "Buying with your partner, and the lawyer asks: joint tenancy, or tenancy in common? ⚖️\n\nJoint tenancy: you own the whole home together, and if one passes on, the other gets it all. Tenancy in common: you each own a share, like 50 50 or 70 30, and your share goes by your will.\n\nDecide before signing.\n\nSend this to the person you're buying with 👇\n\nGeneral information, not legal advice.",
+ "hashtags": "#property #jointtenancy #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "WHICH ONE?"
+   },
+   "say": "You're buying a home with your partner, and the lawyer asks: joint tenancy, or tenancy in common?",
+   "cap": "joint tenancy or *tenancy in common?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Joint tenancy",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "or tenancy in common?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "30 SECONDS"
+   },
+   "say": "Here's what each one means, in 30 seconds.",
+   "cap": "each one in *30 seconds*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What each means",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "in 30 seconds",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TOGETHER",
+    "bld": "condo"
+   },
+   "say": "Joint tenancy means you own the whole home together. If one passes on, the other gets it all.",
+   "cap": "joint: *the other gets it all*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Joint tenancy",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "survivor gets it all",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     70,
+     30
+    ],
+    "labels": [
+     "YOU",
+     "PARTNER"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Tenancy in common means you each own a share, like 50 50 or 70 30. Your share goes by your will, not to your partner automatically.",
+   "cap": "in common: *shares go by will*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Tenancy in common",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "each share by will",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "DECIDE NOW"
+   },
+   "say": "Decide this before signing. It affects your family, and later, your options.",
+   "cap": "decide *before signing*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Decide before signing",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "it affects your family",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SEND THIS",
+    "bld": "condo"
+   },
+   "say": "Send this to the person you're buying with.",
+   "cap": "*send this* to your partner",
+   "stat": "General information, not legal advice",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Send this to",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "your co-buyer",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "v133",
+ "motion": true,
+ "title": "HDB loan\n*or bank loan?*",
+ "pill": "LOANS",
+ "source": "HDB loan rules",
+ "caption": "Buying a flat, and the 2.6% HDB loan feels safe? 🏦\n\nThe HDB rate is pegged to CPF, and both loans can cover up to 75%. Bank loans are cheaper today but move with the market. You can switch from HDB to a bank later, but never back.\n\nCompare both on your own numbers.\n\nNot sure if you're on track? Comment CHECK 👇\n\nHDB loan rules. Bank rates change often.",
+ "hashtags": "#hdbloan #homeloan #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "2.6%"
+   },
+   "say": "You're buying a flat, and the HDB loan at 2.6% feels safe.",
+   "cap": "HDB loan at *2.6%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HDB loan at 2.6%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "feels safe?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "NO UNDO"
+   },
+   "say": "Here's the one thing to know before you choose, because you can't undo it.",
+   "cap": "you *can't undo* it",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Know this first",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "you can't undo it",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "HDB LOAN",
+     "price": "CPF PEG"
+    },
+    "r": {
+     "type": "condo",
+     "label": "BANK",
+     "price": "MARKET"
+    }
+   },
+   "say": "The HDB loan rate is pegged to CPF, and both loans can cover up to 75%. Bank loans are cheaper today, but they move with the market.",
+   "cap": "*CPF peg* vs *market rate*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Both up to 75%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "peg vs market",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "HDB → BANK",
+    "b": "NO RETURN",
+    "l": "hdb",
+    "r": "hdb"
+   },
+   "say": "And you can switch from HDB to a bank later, but never from a bank back to HDB.",
+   "cap": "HDB to bank, *never back*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HDB to bank: yes",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "bank to HDB: never",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "COMPARE"
+   },
+   "say": "Compare both on your own numbers, and decide how much rate risk you can live with.",
+   "cap": "compare on *your numbers*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Compare your numbers",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "choose your risk",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "HDB loan rules. Bank rates change",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

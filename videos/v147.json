@@ -1,0 +1,199 @@
+{
+ "id": "v147",
+ "motion": true,
+ "title": "Renting out?\n*Your interest counts*",
+ "pill": "TAX",
+ "source": "IRAS rental income rules",
+ "caption": "Renting out your condo for $4,000 a month and paying tax on every dollar? 🧾\n\nFor a rented property, the home loan interest can be deducted from rental income. So can property tax, maintenance fees and repairs. Your tax is on what's left.\n\nAsk your bank for a yearly interest statement, and keep your receipts.\n\nSave this before tax season 👇\n\nIRAS rental income rules. Not tax advice.",
+ "hashtags": "#rentalincome #tax #investment #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "$4,000 RENT"
+   },
+   "say": "You rent out your condo for 4,000 dollars a month, and you pay tax on every dollar.",
+   "cap": "tax on *every dollar?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$4,000 rent",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "tax on every dollar?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "CLAIM IT"
+   },
+   "say": "Here's a cost you can claim, and the records to keep.",
+   "cap": "a cost you *can claim*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "A cost you can claim",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and what to keep",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "INTEREST"
+   },
+   "say": "For a rented property, the interest on its home loan can be deducted from your rental income.",
+   "cap": "*loan interest* is deductible",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Loan interest",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "is deductible",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     48,
+     30
+    ],
+    "labels": [
+     "RENT",
+     "TAXED"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "So can costs like property tax, maintenance fees and repairs. Your tax is on what's left.",
+   "cap": "tax on *what's left*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Property tax · fees · repairs",
+     "x": 540,
+     "y": 350,
+     "s": 80,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "tax on what's left",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "RECEIPTS"
+   },
+   "say": "Ask your bank for a yearly interest statement, and keep your receipts.",
+   "cap": "keep your *statements*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get your interest statement",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "keep receipts",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "condo"
+   },
+   "say": "Save this before tax season.",
+   "cap": "*save this*",
+   "stat": "IRAS rules. Not tax advice",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "for tax season",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

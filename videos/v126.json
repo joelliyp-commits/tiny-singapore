@@ -1,0 +1,209 @@
+{
+ "id": "v126",
+ "motion": true,
+ "title": "Your loan is\n*tested at 4%*",
+ "pill": "LOANS",
+ "source": "MAS TDSR rules; computed",
+ "caption": "You earn $10,000 a month and rates are about 1.5%. So a $1M loan feels easy? 🏦\n\nYour total debt payments can't pass 55% of income: $5,500. But the bank tests your loan at 4%. On paper, that $1M loan costs about $4,770 a month, not $3,450. Add a car loan and you may not pass.\n\nGet an in principle approval before you view.\n\nNot sure if you're on track? Comment CHECK 👇\n\nIllustration, 30 year loan. MAS TDSR rules.",
+ "hashtags": "#homeloan #tdsr #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "$1M LOAN"
+   },
+   "say": "You earn 10,000 dollars a month, and today's rate is about 1.5%. So a 1 million dollar loan feels easy.",
+   "cap": "*$10K* income, *$1M* loan",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Earn $10,000",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "rates ~1.5%",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "$1M feels easy?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE TEST"
+   },
+   "say": "Here's how the bank actually decides what you can borrow.",
+   "cap": "how the bank *really decides*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "How the bank",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "really decides",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "55%"
+   },
+   "say": "Your total debt payments can't pass 55% of your income: 5,500 dollars.",
+   "cap": "debts capped at *55%*: *$5,500*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "All debts ≤ 55%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "= $5,500 a month",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     3450,
+     4770
+    ],
+    "labels": [
+     "AT 1.5%",
+     "AT 4%"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "But the bank tests your loan at 4%, not today's rate. At 4%, that 1 million dollar loan costs about 4,770 a month on paper, not 3,450. Add a car loan, and you may not pass.",
+   "cap": "tested at *4%*: *$4,770* a month",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Tested at 4%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$4,770, not $3,450",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "AIP FIRST"
+   },
+   "say": "Get an in principle approval before you view, so you know your real ceiling.",
+   "cap": "get an *in principle approval*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get approval first",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "know your real ceiling",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Illustration, 30 year loan. MAS TDSR",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

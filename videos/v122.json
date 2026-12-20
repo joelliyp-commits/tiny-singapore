@@ -1,0 +1,207 @@
+{
+ "id": "v122",
+ "motion": true,
+ "title": "1,716 to 388.\n*Market cooling?*",
+ "pill": "NEW LAUNCH",
+ "source": "URA via 99.co",
+ "caption": "1,716 new homes sold in October. Only 388 in November. Is the market cooling? 🏗️\n\nNovember had no new launches at all. Buyers moved when good projects were priced right. And about 12,400 new homes across 27 projects are expected in 2027.\n\nUse this quiet period to fix your budget and your shortlist.\n\nNot sure if you're on track? Comment CHECK 👇\n\nSource: URA developer sales via 99.co, 15 Dec 2026.",
+ "hashtags": "#newlaunch #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     1716,
+     388
+    ],
+    "labels": [
+     "OCT",
+     "NOV"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "1,716 new homes sold in October. Only 388 in November. So the market must be cooling.",
+   "cap": "*1,716* to *388*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "October: 1,716",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "November: 388",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "cooling?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "COOLING?"
+   },
+   "say": "Here's what that drop really means, and how to use the next few weeks.",
+   "cap": "what the drop *really means*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What the drop means",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and how to use it",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "0 LAUNCHES"
+   },
+   "say": "November had no new launches at all. Buyers moved when good projects were priced right.",
+   "cap": "*no launches* in November",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "No new launches",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "in November",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "township",
+   "p": {
+    "stage": 3
+   },
+   "say": "And about 12,400 new homes across 27 projects are expected to launch in 2027.",
+   "cap": "*12,400 homes* coming in 2027",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "2027: ~12,400 homes",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "across 27 projects",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "PLAN NOW"
+   },
+   "say": "Use the quiet weeks to fix your budget and your shortlist.",
+   "cap": "fix your *budget and shortlist*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Use the quiet weeks",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "budget + shortlist",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Source: URA via 99.co, 15 Dec 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

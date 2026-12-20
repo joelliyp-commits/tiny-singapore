@@ -1,0 +1,206 @@
+{
+ "id": "v128",
+ "motion": true,
+ "title": "Buy first, sell later:\n*6 months*",
+ "pill": "ABSD",
+ "source": "IRAS ABSD remission",
+ "caption": "Buying a $1.5M condo before selling your HDB? The stamp duty bill includes $300,000 extra 🏠\n\nMarried couples with at least one citizen pay 20% extra upfront on a second home, and get it back if they sell the first within 6 months: from purchase for a completed home, from completion for a new launch. No extensions.\n\nPlan your sale date before you sign.\n\nComment PLAN for the calculator 👇\n\nIRAS ABSD remission for married couples. Conditions apply.",
+ "hashtags": "#absd #stampduty #upgrade #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "+$300,000"
+   },
+   "say": "You buy a 1.5 million dollar condo before you sell your HDB flat. The stamp duty bill includes 300,000 dollars extra.",
+   "cap": "*$300,000* extra stamp duty",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.5M condo",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before selling HDB",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "+$300,000 duty",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "6 MONTHS"
+   },
+   "say": "Here's how couples get that back, and the deadline you can't miss.",
+   "cap": "the deadline you *can't miss*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "How to get it back",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and the deadline",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "20% UPFRONT"
+   },
+   "say": "As a married couple with at least one citizen, you pay 20% extra upfront on your second home.",
+   "cap": "*20%* extra upfront",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Married, one citizen",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "pay 20% upfront",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "6 MONTHS"
+   },
+   "say": "You get it back if you sell your first home within 6 months: from purchase for a completed home, or from completion for a new launch. And there are no extensions.",
+   "cap": "sell within *6 months*. *no extensions*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sell within 6 months",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "refund",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "no extensions",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "PLAN IT"
+   },
+   "say": "Plan your sale date before you sign, not after.",
+   "cap": "plan your *sale date* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Plan your sale date",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you sign",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "PLAN",
+    "bld": "hdb"
+   },
+   "say": "Comment PLAN and we'll send you the calculator used in this video.",
+   "cap": "comment *PLAN*",
+   "stat": "IRAS ABSD remission. Conditions apply",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the calculator",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment PLAN",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

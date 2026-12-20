@@ -1,0 +1,257 @@
+{
+ "id": "v140",
+ "motion": true,
+ "title": "New launch: you don't\n*pay it all at once*",
+ "pill": "NEW LAUNCH",
+ "source": "Progressive payment scheme; Stacked Homes; 99.co",
+ "caption": "Booked a $1.5M new launch and worried about the full loan from day one? 🏗️\n\n5% to book, then 15% within 8 weeks. Stamp duty is separate, $44,600. Then the bank pays in stages as the building rises: 10, 10, then 5% at a time. 25% comes at TOP, and the last 15% at completion.\n\nMap each stage to a date.\n\nSave this before your next showflat 👇\n\nProgressive payment scheme. Timing varies by project.",
+ "hashtags": "#newlaunch #condo #progressivepayment #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "developer",
+   "p": {
+    "land": "$1.5M",
+    "sell": "BOOKED",
+    "mult": "STAGES"
+   },
+   "say": "You book a 1.5 million dollar new launch, and you're scared of the full loan from day one.",
+   "cap": "full loan *from day one?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.5M new launch",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "full loan from day one?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "STAGES"
+   },
+   "say": "Here's how the payments are spread, and when they really hit you.",
+   "cap": "when payments *really hit*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "How payments spread",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and when they hit",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "8 WEEKS"
+   },
+   "say": "You pay 5% to book, then 15% within 8 weeks. Stamp duty is separate, 44,600 dollars.",
+   "cap": "*5%*, then *15%* in 8 weeks",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "5% to book",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "15% within 8 weeks",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "+ $44,600 duty",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     10,
+     10,
+     5,
+     5,
+     5,
+     5,
+     25,
+     15
+    ],
+    "labels": [
+     "FDN",
+     "FRAME",
+     "WALL",
+     "CEIL",
+     "ELEC",
+     "ROAD",
+     "TOP",
+     "CSC"
+    ],
+    "cols": [
+     2908253,
+     2908253,
+     2908253,
+     2908253,
+     2908253,
+     2908253,
+     14710863,
+     14710863
+    ]
+   },
+   "say": "After that, the bank pays in stages as the building rises: 10, 10, then 5% at a time. The biggest chunk, 25%, comes at TOP, and the last 15% at completion.",
+   "cap": "*25%* at TOP, *15%* at completion",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Stages as it rises",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "25% at TOP, 15% at end",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "MAP IT"
+   },
+   "say": "Map each stage to a date, and plan your rent or current loan around it.",
+   "cap": "map *each stage* to a date",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Map each stage",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "to a date",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "condo"
+   },
+   "say": "Save this before your next showflat.",
+   "cap": "*save this*",
+   "stat": "Progressive payment scheme",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before the showflat",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

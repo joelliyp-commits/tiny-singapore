@@ -1,0 +1,236 @@
+{
+ "id": "v136",
+ "motion": true,
+ "title": "Record high.\n*Fewer buyers.*",
+ "pill": "CONDO",
+ "source": "SRX and 99.co October 2026",
+ "caption": "Condo resale prices hit a record high in October. So yours must sell at a record too? 🏢\n\nPrices rose 1.3% that month, but sales were about 9% below a year earlier. City centre condos rose about 3.6%, suburban ones about 0.4%. The right units still find buyers, but not every unit.\n\nPrice yours off recent deals that truly compare.\n\nNot sure if you're on track? Comment CHECK 👇\n\nSource: SRX and 99.co, October 2026 flash.",
+ "hashtags": "#condo #resale #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "tower",
+   "p": {
+    "hl": {
+     "9": "g"
+    },
+    "tags": [
+     {
+      "f": 9,
+      "text": "RECORD",
+      "col": "g",
+      "side": 1
+     }
+    ]
+   },
+   "say": "Condo resale prices hit a record high in October. So yours must sell at a record too.",
+   "cap": "*record high* in October",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Condo resale prices",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "record high",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "yours too?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE CATCH"
+   },
+   "say": "Here's what the record hides, and how to price your unit properly.",
+   "cap": "what the record *hides*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What the record hides",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "price yours properly",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     1.3,
+     9.1
+    ],
+    "labels": [
+     "PRICE +",
+     "SALES -"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Prices rose 1.3 percent that month, but sales were about 9 percent below a year earlier.",
+   "cap": "prices *+1.3%*, sales *down 9%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Prices +1.3%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "sales down ~9%",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "condo",
+     "label": "CITY",
+     "price": "+3.6%"
+    },
+    "r": {
+     "type": "condo",
+     "label": "SUBURBS",
+     "price": "+0.4%"
+    }
+   },
+   "say": "City centre condos rose about 3.6 percent. Suburban ones, about 0.4. The right units still find buyers, but not every unit.",
+   "cap": "city *+3.6%*, suburbs *+0.4%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Not every unit",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "gains the same",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "COMPARE",
+    "bld": "condo"
+   },
+   "say": "Price yours off recent deals that truly compare: same project or area, size and floor.",
+   "cap": "price off *true comparables*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Same project or area",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "same size, floor",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "true comparables",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "condo"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Source: SRX and 99.co, Oct 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "v129",
+ "motion": true,
+ "title": "Sell within 4 years?\n*Up to 16%*",
+ "pill": "SSD",
+ "source": "MOF; IRAS",
+ "caption": "Bought a condo in 2025? Selling next year could cost 12% of the price in tax 🏢\n\nHomes bought from 4 July 2025 carry seller's stamp duty for 4 years: 16%, 12%, 8%, then 4%. On a $1.3M sale in year 2, that's $156,000.\n\nMark your 4 year date the day you buy.\n\nSave this before your next viewing 👇\n\nMOF and IRAS SSD rates for purchases from 4 July 2025.",
+ "hashtags": "#ssd #stampduty #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "-12%",
+    "bld": "condo",
+    "dir": "down"
+   },
+   "say": "You bought a condo in 2025. If you sell it next year, you could lose 12% of the price in tax.",
+   "cap": "*12%* of the price in tax",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Bought in 2025",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "sell next year?",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "12% in tax",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "TIMELINE"
+   },
+   "say": "Here's the timeline that decides how much you pay.",
+   "cap": "the *timeline* that decides",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The timeline",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "that decides the tax",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     16,
+     12,
+     8,
+     4
+    ],
+    "labels": [
+     "YR 1",
+     "YR 2",
+     "YR 3",
+     "YR 4"
+    ],
+    "cols": [
+     14710863,
+     14710863,
+     2908253,
+     2908253
+    ]
+   },
+   "say": "Homes bought from July 2025 carry seller's stamp duty for 4 years. Sell in year 1, 16%. Year 2, 12%. Year 3, 8%. Year 4, 4%.",
+   "cap": "*16%, 12%, 8%, 4%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "4 years of SSD",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "16% · 12% · 8% · 4%",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$156,000"
+   },
+   "say": "On a 1.3 million dollar sale in year 2, that's 156,000 dollars.",
+   "cap": "year 2 on $1.3M: *$156,000*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.3M sale, year 2",
+     "x": 540,
+     "y": 350,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$156,000",
+     "x": 540,
+     "y": 480,
+     "s": 110,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "4 YEARS"
+   },
+   "say": "Mark your 4 year date the day you buy, and plan your exit around it.",
+   "cap": "mark your *4 year date*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Mark your 4 year date",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "plan your exit",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "condo"
+   },
+   "say": "Save this before your next viewing.",
+   "cap": "*save this*",
+   "stat": "MOF and IRAS SSD rates",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you view",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

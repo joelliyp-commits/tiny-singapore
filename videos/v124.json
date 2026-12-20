@@ -1,0 +1,213 @@
+{
+ "id": "v124",
+ "motion": true,
+ "title": "$910 psf\n*for the land alone*",
+ "pill": "LAND",
+ "source": "URA tender results via EdgeProp",
+ "caption": "$1.82 billion for one plot of land in the west, before a single brick 🏗️\n\nThe top bid was about $910 psf of floor area, 39% above the only other bid. Land plus building cost sets the floor for a developer's price. Old resale prices nearby can't tell you that.\n\nJudge any launch against what the next one will cost to build.\n\nComment WHY 👇\n\nSource: URA tender results, as reported.",
+ "hashtags": "#newlaunch #gls #landbid #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "developer",
+   "p": {
+    "land": "$1.82B",
+    "sell": "LAUNCH",
+    "mult": "LAND"
+   },
+   "say": "1.82 billion dollars, for one plot of land in the west, before a single brick.",
+   "cap": "*$1.82 billion*, no bricks yet",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.82 billion",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "for the land alone",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "NEXT PRICE"
+   },
+   "say": "Here's what that bid tells you about the next launch prices.",
+   "cap": "what it says about *next launches*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What the bid says",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "about next launches",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     910,
+     655
+    ],
+    "labels": [
+     "TOP BID",
+     "2ND BID"
+    ],
+    "cols": [
+     14710863,
+     2908253
+    ]
+   },
+   "say": "The top bid was about 910 dollars per square foot of floor area, 39 percent above the only other bid.",
+   "cap": "*$910 psf*, *39%* above",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Top bid ~$910 psf",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "39% above the next",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tower",
+   "p": {
+    "hl": {
+     "2": "g"
+    },
+    "tags": [
+     {
+      "f": 2,
+      "text": "FLOOR PRICE",
+      "col": "g",
+      "side": 1
+     }
+    ]
+   },
+   "say": "Land plus building cost sets the floor for a developer's price. Old resale prices nearby can't tell you that.",
+   "cap": "land + build = *price floor*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Land + build cost",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "sets the floor",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "NEXT LAUNCH",
+    "b": "OLD RESALE",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "Judge any launch against what the next one will cost to build, not only against old resale.",
+   "cap": "judge by *the next launch*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Compare with the next",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "not just old resale",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "WHY",
+    "bld": "condo"
+   },
+   "say": "Most people decide this wrongly. Comment WHY to see the mistake.",
+   "cap": "comment *WHY*",
+   "stat": "Source: URA tender results",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The mistake?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment WHY",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

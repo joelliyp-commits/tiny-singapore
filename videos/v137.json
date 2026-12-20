@@ -1,0 +1,211 @@
+{
+ "id": "v137",
+ "motion": true,
+ "title": "$700,000 more.\n*Or $20,000.*",
+ "pill": "CONDO",
+ "source": "Stacked Homes, 26 Nov 2026",
+ "caption": "Buying your first condo, and a 1 bedder looks like the easy entry? 🏢\n\nOne study found the median resale 3 bedder went from $1.39M to $2.09M in 10 years. The median 1 bedder went from $880,000 to $900,000. Families are a deeper pool of buyers than investors.\n\nBefore you buy, ask who will buy from you, and how many of them there are.\n\nComment WHY 👇\n\nSource: Stacked Homes study, 26 Nov 2026.",
+ "hashtags": "#condo #resale #investment #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "condo",
+     "label": "1 BED",
+     "price": "EASY?"
+    },
+    "r": {
+     "type": "condo",
+     "label": "3 BED",
+     "price": "BIGGER"
+    }
+   },
+   "say": "You're buying your first condo, and a 1 bedder looks like the easy entry.",
+   "cap": "1 bedder: *the easy entry?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "First condo",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "a 1 bedder?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "10 YEARS"
+   },
+   "say": "Here's what 10 years did to two unit sizes, and the one question to ask before you buy.",
+   "cap": "what *10 years* did",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What 10 years did",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and one question",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     700,
+     20
+    ],
+    "labels": [
+     "3 BED",
+     "1 BED"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "One study found the median resale 3 bedder went from 1.39 million to 2.09 million dollars in 10 years. The median 1 bedder went from 880,000 to 900,000.",
+   "cap": "3 bed *+$700K*, 1 bed *+$20K*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "3 bed: +$700,000",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "1 bed: +$20,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FAMILIES",
+    "bld": "condo"
+   },
+   "say": "Families are a deeper pool of buyers than investors.",
+   "cap": "families: a *deeper pool*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Families are",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "a deeper buyer pool",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "WHO BUYS?",
+    "b": "HOW MANY?",
+    "l": "condo",
+    "r": "condo"
+   },
+   "say": "Before you buy, ask who will buy from you, and how many of them there are.",
+   "cap": "*who will buy* from you?",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Who buys from you?",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and how many?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "WHY",
+    "bld": "condo"
+   },
+   "say": "Most people decide this wrongly. Comment WHY to see the mistake.",
+   "cap": "comment *WHY*",
+   "stat": "Source: Stacked Homes, 26 Nov 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The mistake?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment WHY",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

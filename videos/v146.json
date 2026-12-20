@@ -1,0 +1,206 @@
+{
+ "id": "v146",
+ "motion": true,
+ "title": "MOP first,\n*condo later*",
+ "pill": "HDB",
+ "source": "HDB rules",
+ "caption": "BTO 3 years in, and you've found a condo launch you love? 🏢\n\nHDB owners must finish their minimum occupation period before buying private property. That's 5 years for most flats, from key collection. Until then, you can't buy, even with cash.\n\nUse the wait to build cash, check your loan, and shortlist launches for your MOP year.\n\nComment your flat type and town 👇\n\nHDB rules.",
+ "hashtags": "#hdb #mop #upgrade #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "YEAR 3",
+     "price": "BTO"
+    },
+    "r": {
+     "type": "condo",
+     "label": "LAUNCH",
+     "price": "LOVE IT"
+    }
+   },
+   "say": "Your BTO is 3 years in, and you've found a condo launch you love.",
+   "cap": "BTO *year 3*, condo in sight",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "BTO year 3",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "a condo you love",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WHEN?"
+   },
+   "say": "Here's the rule that decides when you can buy, and how to use the wait.",
+   "cap": "the rule that *decides when*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "When can you buy?",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and how to use the wait",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "5 YRS"
+   },
+   "say": "HDB owners must finish their minimum occupation period before buying private property. That's 5 years for most flats, counted from key collection.",
+   "cap": "*MOP first*: 5 years",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "MOP first",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "5 years from keys",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "EVEN CASH"
+   },
+   "say": "Until then, you can't buy, even with cash.",
+   "cap": "*not even with cash*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Until then",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "not even with cash",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "MOP YEAR"
+   },
+   "say": "Use the wait to build your cash, check your loan, and shortlist launches for your MOP year.",
+   "cap": "use the *wait*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Build your cash",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "check your loan",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "shortlist",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "teal",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TELL US",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "HDB rules",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

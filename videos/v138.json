@@ -1,0 +1,211 @@
+{
+ "id": "v138",
+ "motion": true,
+ "title": "$940,000\n*to upgrade*",
+ "pill": "UPGRADE",
+ "source": "Stacked Homes, 25 Nov 2026",
+ "caption": "Own a 5 room flat in Queenstown, and the condo you want costs $940,000 more? 🏠\n\nOne study found a 5 room there resold for about $1.26M, and a family size condo nearby about $2.2M. That's the smallest gap of 24 towns studied, and most towns are wider.\n\nWork out your own gap first, then check your loan and CPF.\n\nComment your flat type and town 👇\n\nSource: Stacked Homes study, 25 Nov 2026.",
+ "hashtags": "#upgrade #hdb #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "5 ROOM",
+     "price": "$1.26M"
+    },
+    "r": {
+     "type": "condo",
+     "label": "CONDO",
+     "price": "$2.2M"
+    }
+   },
+   "say": "You own a 5 room flat in Queenstown, and the condo you want costs 940,000 dollars more.",
+   "cap": "*$940,000* more",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Queenstown 5 room",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "condo: $940,000 more",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE GAP"
+   },
+   "say": "Here's why that gap matters more than the condo price.",
+   "cap": "the *gap* matters most",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The gap matters",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "more than the price",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     1.26,
+     2.2
+    ],
+    "labels": [
+     "5 ROOM",
+     "CONDO"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "One study found a 5 room there resold for about 1.26 million dollars. A family size condo nearby, about 2.2 million.",
+   "cap": "*$1.26M* vs *$2.2M*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "5 room: ~$1.26M",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "condo: ~$2.2M",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SMALLEST",
+    "bld": "hdb"
+   },
+   "say": "That's the smallest gap of 24 towns studied, and most towns are wider.",
+   "cap": "smallest of *24 towns*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Smallest gap",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "of 24 towns",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "YOUR GAP",
+    "b": "LOAN + CPF",
+    "l": "hdb",
+    "r": "condo"
+   },
+   "say": "Work out your own gap first, then check your loan and CPF against it.",
+   "cap": "work out *your own gap*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Your gap first",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "then loan and CPF",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TELL US",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Source: Stacked Homes, 25 Nov 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "v142",
+ "motion": true,
+ "title": "Your first condo:\n*the cash you need*",
+ "pill": "CONDO",
+ "source": "MAS; IRAS; computed",
+ "caption": "Buying your first condo at $1.2M and think 20% down is all you need? 🏢\n\nAt least 5% must be cash: $60,000. Another 20%, $240,000, can be cash or CPF. The bank lends 75%. Then stamp duty on top: $32,600.\n\nCheck your CPF and your cash separately before you view.\n\nComment PLAN for the calculator 👇\n\nIllustration. First loan, 75% LTV. MAS and IRAS rules.",
+ "hashtags": "#condo #downpayment #stampduty #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "$1.2M"
+   },
+   "say": "You're buying your first condo at 1.2 million dollars, and you think 20% down is all you need.",
+   "cap": "first condo, *$1.2M*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "First condo: $1.2M",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "20% down",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "is that all?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE SPLIT"
+   },
+   "say": "Here's the full split, so nothing catches you at signing.",
+   "cap": "the *full split*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The full split",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "no surprises at signing",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     60,
+     240,
+     900
+    ],
+    "labels": [
+     "CASH 5%",
+     "CASH/CPF",
+     "LOAN 75%"
+    ],
+    "cols": [
+     14710863,
+     2908253,
+     2908253
+    ]
+   },
+   "say": "At least 5% must be cash: 60,000 dollars. Another 20%, 240,000, can be cash or CPF. The bank lends the remaining 75%.",
+   "cap": "*$60K* cash, *$240K* cash or CPF",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "5% cash: $60,000",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "20% cash/CPF: $240,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$32,600"
+   },
+   "say": "Then stamp duty on top: 32,600 dollars.",
+   "cap": "stamp duty *$32,600*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Then stamp duty",
+     "x": 540,
+     "y": 350,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$32,600",
+     "x": 540,
+     "y": 480,
+     "s": 110,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "CASH",
+    "label": "CPF"
+   },
+   "say": "Check your CPF balance and your cash separately before you view.",
+   "cap": "check *CPF and cash* apart",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check CPF and cash",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "separately",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "PLAN",
+    "bld": "condo"
+   },
+   "say": "Comment PLAN and we'll send you the calculator used in this video.",
+   "cap": "comment *PLAN*",
+   "stat": "Illustration. First loan. MAS and IRAS",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the calculator",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment PLAN",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

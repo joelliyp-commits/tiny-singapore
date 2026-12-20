@@ -1,0 +1,246 @@
+{
+ "id": "v125",
+ "motion": true,
+ "title": "HDB down,\n*private up*",
+ "pill": "UPGRADE",
+ "source": "HDB and URA via EdgeProp; Business Today",
+ "caption": "Your HDB flat's price fell 3 quarters in a row, while the condo you want went up 📉📈\n\nHDB resale prices dipped 0.2% last quarter, a third straight fall. Private prices rose 1.4%. When you sell lower and buy higher, the gap widens every quarter you wait.\n\nWork out your gap today, in cash and CPF.\n\nComment your flat type and town 👇\n\nSource: HDB and URA third quarter 2026 figures.",
+ "hashtags": "#hdb #upgrade #condo #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "YOUR HDB",
+     "price": "DOWN"
+    },
+    "r": {
+     "type": "condo",
+     "label": "CONDO",
+     "price": "UP"
+    }
+   },
+   "say": "Your HDB flat's price went down 3 quarters in a row, while the condo you want went up.",
+   "cap": "HDB *down*, condo *up*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HDB down 3 quarters",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "the condo went up",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE GAP"
+   },
+   "say": "Here's what that gap means for your upgrade, and the one number to work out.",
+   "cap": "the *one number* to work out",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What the gap means",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "one number to know",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     0.2,
+     1.4
+    ],
+    "labels": [
+     "HDB -0.2%",
+     "PVT +1.4%"
+    ],
+    "cols": [
+     14710863,
+     2908253
+    ]
+   },
+   "say": "HDB resale prices dipped 0.2% last quarter, a third straight fall. Private prices rose 1.4%.",
+   "cap": "HDB *-0.2%*, private *+1.4%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HDB: -0.2%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Private: +1.4%",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "dominoes",
+   "p": {
+    "labels": [
+     "SELL",
+     "GAP",
+     "BUY"
+    ],
+    "fall": true,
+    "q": false
+   },
+   "say": "When you sell lower and buy higher, the gap you need to cover gets wider every quarter you wait.",
+   "cap": "the gap *widens* as you wait",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sell lower, buy higher",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "the gap widens",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "YOUR FLAT",
+    "b": "THE CONDO",
+    "l": "hdb",
+    "r": "condo"
+   },
+   "say": "Work out your gap today: your flat's likely price against the condo you want, in cash and CPF.",
+   "cap": "work out *your gap* today",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Work out your gap",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "in cash and CPF",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TELL US",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Source: HDB and URA 3Q 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

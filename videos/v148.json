@@ -1,0 +1,208 @@
+{
+ "id": "v148",
+ "motion": true,
+ "title": "6 months\n*of buffer*",
+ "pill": "PLAN",
+ "source": "General guide",
+ "caption": "Just upgraded, the new instalment is $4,800 a month, and savings are almost empty? 🏠\n\nJobs change and rates move. Many owners keep about 6 months of instalments in cash. At $4,800, that's $28,800, set aside before you commit.\n\nAdd the buffer to your budget before you choose a price.\n\nComment PLAN for the calculator 👇\n\nGeneral guide, not financial advice.",
+ "hashtags": "#upgrade #homeloan #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "$4,800/MTH"
+   },
+   "say": "You've just upgraded. Your new instalment is 4,800 dollars a month, and your savings are almost empty.",
+   "cap": "*$4,800* a month, savings *empty*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Just upgraded",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$4,800 a month",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "savings empty",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "ONE NUMBER"
+   },
+   "say": "Here's the one number that makes an upgrade feel safe.",
+   "cap": "the number that *feels safe*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "One number",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "makes it feel safe",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "wave",
+   "p": {
+    "n": "RATES MOVE"
+   },
+   "say": "Jobs change and rates move.",
+   "cap": "jobs change, *rates move*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Jobs change",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "rates move",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     28800,
+     4800
+    ],
+    "labels": [
+     "6 MONTHS",
+     "1 MONTH"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Many owners keep about 6 months of instalments in cash. At 4,800, that's 28,800 dollars, set aside before you commit.",
+   "cap": "6 months: *$28,800*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "6 months of instalments",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$28,800 in cash",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "BUDGET"
+   },
+   "say": "Add the buffer to your budget before you choose a price, not after.",
+   "cap": "buffer *before* the price",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Add the buffer",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before the price",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "PLAN",
+    "bld": "hdb"
+   },
+   "say": "Comment PLAN and we'll send you the calculator used in this video.",
+   "cap": "comment *PLAN*",
+   "stat": "General guide, not financial advice",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the calculator",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment PLAN",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

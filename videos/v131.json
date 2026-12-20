@@ -1,0 +1,208 @@
+{
+ "id": "v131",
+ "motion": true,
+ "title": "Your second loan\n*is only 45%*",
+ "pill": "INVEST",
+ "source": "MAS LTV rules; IRAS",
+ "caption": "Still have a home loan and eyeing a $1.2M investment condo? 🏢\n\nWith a loan outstanding, the bank lends at most 45%: $540,000. You cover $660,000, at least $300,000 in cash. Then 20% extra stamp duty, another $240,000.\n\nAdd up your cash, CPF and stamp duty before you view.\n\nComment PLAN for the calculator 👇\n\nIllustration. MAS LTV rules. Citizen's second property.",
+ "hashtags": "#homeloan #ltv #absd #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "hdb",
+     "label": "LOAN 1",
+     "price": "ONGOING"
+    },
+    "r": {
+     "type": "condo",
+     "label": "$1.2M",
+     "price": "45% LOAN"
+    }
+   },
+   "say": "You still have a home loan, and you want a 1.2 million dollar investment condo.",
+   "cap": "second home with a *loan running*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Loan still running",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$1.2M condo next?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "CASH?"
+   },
+   "say": "Here's how much cash you really need, before you fall in love with a showflat.",
+   "cap": "the *cash you really need*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The cash you need",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before the showflat",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     540,
+     660
+    ],
+    "labels": [
+     "BANK 45%",
+     "YOU"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "With a loan outstanding, the bank lends at most 45%: 540,000 dollars. You cover 660,000, and at least 300,000 must be cash.",
+   "cap": "bank *$540K*, you *$660K*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Bank: $540,000",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "You: $660,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "+$240,000"
+   },
+   "say": "Then extra stamp duty of 20%, another 240,000.",
+   "cap": "plus *$240,000* stamp duty",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Extra stamp duty 20%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "+$240,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "ADD IT UP"
+   },
+   "say": "Add up your cash, CPF and stamp duty before you view.",
+   "cap": "add up *cash, CPF, duty*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Cash · CPF · duty",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "add it up first",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "PLAN",
+    "bld": "condo"
+   },
+   "say": "Comment PLAN and we'll send you the calculator used in this video.",
+   "cap": "comment *PLAN*",
+   "stat": "Illustration. MAS LTV rules",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Get the calculator",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment PLAN",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

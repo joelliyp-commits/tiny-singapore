@@ -1,0 +1,209 @@
+{
+ "id": "v127",
+ "motion": true,
+ "title": "30% of your income,\n*not 55%*",
+ "pill": "LOANS",
+ "source": "MAS MSR rules; computed",
+ "caption": "Household income $8,000 a month? For an HDB flat or new EC, your loan instalment can't pass $2,400 🏠\n\nFor HDB flats and ECs, home loans can't take more than 30% of income. Over 25 years, $2,400 a month supports a loan of only about $500,000.\n\nGet your HFE letter and bank approval before you shortlist.\n\nNot sure if you're on track? Comment CHECK 👇\n\nMAS MSR rule. Loan amount is an illustration at 3%.",
+ "hashtags": "#hdb #ec #msr #homeloan #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "$2,400",
+    "label": "CAP"
+   },
+   "say": "Your household earns 8,000 dollars a month. For an HDB flat or new EC, your loan instalment can't pass 2,400.",
+   "cap": "*$8,000* income, *$2,400* cap",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Earn $8,000",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "HDB or new EC",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "cap: $2,400",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE CAP"
+   },
+   "say": "Here's the rule that caps you, and how to know your number early.",
+   "cap": "the rule that *caps you*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The rule that caps you",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "know your number",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "30%"
+   },
+   "say": "For HDB flats and ECs, there's a second limit: your home loans can't take more than 30% of your income.",
+   "cap": "home loans ≤ *30%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HDB and EC loans",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "≤ 30% of income",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     2400,
+     8000
+    ],
+    "labels": [
+     "MAX LOAN",
+     "INCOME"
+    ],
+    "cols": [
+     14710863,
+     2908253
+    ]
+   },
+   "say": "At 8,000 a month, that's 2,400. Over 25 years, that supports a loan of only about 500,000 dollars.",
+   "cap": "supports only *~$500,000*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$2,400 for 25 years",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "≈ $500,000 loan",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "HFE + AIP"
+   },
+   "say": "Get your HFE letter and bank approval before you shortlist, so you only view what fits.",
+   "cap": "get *HFE and approval* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "HFE + bank approval",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you shortlist",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "MAS MSR. Illustration at 3%",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

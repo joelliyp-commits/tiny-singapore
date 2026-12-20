@@ -1,0 +1,197 @@
+{
+ "id": "v123",
+ "motion": true,
+ "title": "EC: 5 years\n*or 10 years?*",
+ "pill": "EC",
+ "source": "Stacked Homes; EdgeProp",
+ "caption": "Same EC, same estate. One family can sell after 5 years, the other waits 10 🏢\n\nEC land sold from May 2026 comes with a 10 year MOP and no deferred payment. EC launches expected in 2027 are still on the old rules. Same home type, very different exit.\n\nCheck which rules your project falls under.\n\nComment your flat type and town 👇\n\nSources: Stacked Homes; EdgeProp.",
+ "hashtags": "#ec #executivecondo #mop #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "versus",
+   "p": {
+    "l": {
+     "type": "condo",
+     "label": "EC A",
+     "price": "5 YEARS"
+    },
+    "r": {
+     "type": "condo",
+     "label": "EC B",
+     "price": "10 YEARS"
+    }
+   },
+   "say": "Same EC, same estate. One family can sell after 5 years, the other waits 10.",
+   "cap": "*5 years* or *10 years?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Same type of home",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "5 years or 10?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WHICH ONE?"
+   },
+   "say": "Here's how to tell which rule your EC falls under.",
+   "cap": "which rule *is yours?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Which rule",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "applies to yours?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "10 YRS"
+   },
+   "say": "EC land sold from May 2026 comes with a 10 year MOP and no deferred payment.",
+   "cap": "land from May 2026: *10 years*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "EC land from May 2026",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "10 year MOP",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "township",
+   "p": {
+    "stage": 2
+   },
+   "say": "The EC launches expected in 2027 are still on the old rules. Same type of home, very different exit.",
+   "cap": "2027 launches: *old rules*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "2027 EC launches",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "still on old rules",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "CHECK RULES"
+   },
+   "say": "Check which rules your project falls under before you plan your next move.",
+   "cap": "*check your project's rules*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check the rules",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before your next move",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TELL US",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "Sources: Stacked Homes; EdgeProp",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

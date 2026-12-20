@@ -1,0 +1,245 @@
+{
+ "id": "v130",
+ "motion": true,
+ "title": "Your CPF comes back\n*with interest*",
+ "pill": "CPF",
+ "source": "CPF rules; computed",
+ "caption": "Used $200,000 of CPF for your flat? Selling 10 years later, you put back about $256,000 💰\n\nEvery CPF dollar used goes back to your CPF account, plus the 2.5% interest it would have earned. That refund comes out of your sale price first. Your cash is what's left.\n\nCheck your accrued interest on the CPF website before you price your flat.\n\nSave this before you sell 👇\n\nIllustration, compounded yearly. CPF rules.",
+ "hashtags": "#cpf #hdb #selling #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "$256K",
+    "label": "CPF"
+   },
+   "say": "You used 200,000 dollars of CPF for your flat. When you sell 10 years later, you have to put back about 256,000.",
+   "cap": "*$200K* used, *$256K* back",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Used $200,000 CPF",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "10 years later",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "put back $256,000",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "WHY?"
+   },
+   "say": "Here's why, and how to see your real cash before you sell.",
+   "cap": "your *real cash* before you sell",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Why it happens",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "see your real cash",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     200,
+     256
+    ],
+    "labels": [
+     "USED",
+     "REFUND"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Every CPF dollar you used goes back to your CPF account, plus the 2.5% interest it would have earned.",
+   "cap": "plus *2.5%* interest",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Every CPF dollar",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "+ 2.5% interest",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "dominoes",
+   "p": {
+    "labels": [
+     "PRICE",
+     "CPF",
+     "CASH"
+    ],
+    "fall": true,
+    "q": false
+   },
+   "say": "That refund comes out of your sale price first. Your cash is only what's left.",
+   "cap": "cash is *what's left*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Refund comes first",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "cash is what's left",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "CHECK CPF"
+   },
+   "say": "Check your accrued interest on the CPF website before you price your flat.",
+   "cap": "check your *accrued interest*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check accrued interest",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you price",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "hdb"
+   },
+   "say": "Save this before you sell.",
+   "cap": "*save this*",
+   "stat": "Illustration. CPF rules",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you sell",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

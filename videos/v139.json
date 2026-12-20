@@ -1,0 +1,217 @@
+{
+ "id": "v139",
+ "motion": true,
+ "title": "Stamp duty on 1.8M:\n*$59,600*",
+ "pill": "STAMP DUTY",
+ "source": "IRAS BSD rates; computed",
+ "caption": "Buying a $1.8M home? Before any extra stamp duty, there's a $59,600 bill 🧾\n\nBuyer's stamp duty comes in layers: 1% on the first $180,000, 2% on the next $180,000, 3% on the next $640,000, 4% on the next $500,000, then 5%. It's due within 14 days.\n\nWork out yours and set it aside before the option fee.\n\nSave this before your next viewing 👇\n\nIRAS BSD rates for residential property.",
+ "hashtags": "#stampduty #bsd #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$59,600"
+   },
+   "say": "You're buying a 1.8 million dollar home. Before any extra stamp duty, there's a 59,600 dollar bill.",
+   "cap": "*$1.8M* home: *$59,600*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$1.8M home",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "basic stamp duty",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "$59,600",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "LAYERS"
+   },
+   "say": "Here's how that number is built, so you can work out yours.",
+   "cap": "how it's *built*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "How it's built",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "work out yours",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "labels": [
+     "180K",
+     "180K",
+     "640K",
+     "500K",
+     "REST"
+    ],
+    "cols": [
+     2908253,
+     2908253,
+     2908253,
+     2908253,
+     14710863
+    ]
+   },
+   "say": "Buyer's stamp duty is charged in layers: 1% on the first 180,000, 2% on the next 180,000, 3% on the next 640,000, 4% on the next 500,000, then 5%.",
+   "cap": "*1, 2, 3, 4, 5%* in layers",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Charged in layers",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "1 · 2 · 3 · 4 · 5%",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "14 DAYS"
+   },
+   "say": "It's due within 14 days of signing or exercising.",
+   "cap": "due in *14 days*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Due within 14 days",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "of signing",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "SET ASIDE"
+   },
+   "say": "Work out your own stamp duty and set it aside before you pay the option fee.",
+   "cap": "*set it aside* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Work out yours",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "set it aside first",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SAVE THIS",
+    "bld": "condo"
+   },
+   "say": "Save this before your next viewing.",
+   "cap": "*save this*",
+   "stat": "IRAS BSD rates",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Save this",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you view",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "v144",
+ "motion": true,
+ "title": "Using CPF for\n*your HDB loan?*",
+ "pill": "CPF",
+ "source": "CPF Home Protection Scheme",
+ "caption": "Paying your HDB loan with CPF every month? Here's the cover that protects your flat 🏠\n\nIf you use CPF for your HDB flat's monthly instalments, you must be covered by the Home Protection Scheme. It pays off the loan if you pass away or become permanently unable to work, up to age 65.\n\nCheck your cover is active and your share is right.\n\nSend this to the person you're buying with 👇\n\nCPF Home Protection Scheme. Conditions apply.",
+ "hashtags": "#cpf #hps #hdbloan #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "MONTHLY",
+    "label": "CPF"
+   },
+   "say": "You pay your HDB loan with CPF every month, and you've never thought about what happens if you can't.",
+   "cap": "CPF pays your loan. *then what?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "CPF pays your loan",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "what if you can't?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "THE COVER"
+   },
+   "say": "Here's the cover that protects your flat, and the one check to do this week.",
+   "cap": "the cover that *protects your flat*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The cover for your flat",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "one check this week",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "HPS"
+   },
+   "say": "If you use CPF for your HDB flat's monthly instalments, you must be covered by the Home Protection Scheme.",
+   "cap": "*Home Protection Scheme*: a must",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "CPF for instalments?",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "HPS is a must",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "TO AGE 65"
+   },
+   "say": "It pays off the loan if you pass away or become permanently unable to work, up to age 65.",
+   "cap": "covers the loan *to 65*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Pays off the loan",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "cover up to 65",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "CHECK HPS"
+   },
+   "say": "Log in to CPF and check that your cover is active and your share is right.",
+   "cap": "check your *cover and share*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Log in to CPF",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "check cover and share",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SEND THIS",
+    "bld": "hdb"
+   },
+   "say": "Send this to the person you're buying with.",
+   "cap": "*send this* to your partner",
+   "stat": "CPF Home Protection Scheme",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Send this to",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "your co-buyer",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

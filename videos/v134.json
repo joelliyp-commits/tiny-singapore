@@ -1,0 +1,200 @@
+{
+ "id": "v134",
+ "motion": true,
+ "title": "Up to $120,000\n*in grants*",
+ "pill": "HDB",
+ "source": "HDB EHG rules",
+ "caption": "First timer couple who thinks you earn too much for a housing grant? 🏠\n\nThe Enhanced CPF Housing Grant gives first timer families up to $120,000, for new or resale flats. It shrinks as income rises. At $8,501 to $9,000 a month, you still get $5,000.\n\nApply for your HFE letter to see your exact grant.\n\nSend this to the person you're buying with 👇\n\nHDB grant rules. Other grants and conditions apply.",
+ "hashtags": "#hdb #housinggrant #bto #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "GRANT?",
+    "label": "CPF"
+   },
+   "say": "You're a first timer couple, and you think you earn too much for any housing grant.",
+   "cap": "earn too much for a *grant?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "First timer couple",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "too much income?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "5 MINUTES"
+   },
+   "say": "Here's how the biggest grant works, and how to check yours in 5 minutes.",
+   "cap": "check yours in *5 minutes*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The biggest grant",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "check yours in 5 min",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$120,000"
+   },
+   "say": "The Enhanced CPF Housing Grant gives first timer families up to 120,000 dollars, for new or resale flats.",
+   "cap": "up to *$120,000*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Enhanced CPF Grant",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "up to $120,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     120,
+     5
+    ],
+    "labels": [
+     "LOWER INCOME",
+     "$9,000"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "It shrinks as your household income rises. At 8,501 to 9,000 dollars a month, you still get 5,000.",
+   "cap": "at *$9,000*, still *$5,000*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Shrinks as income rises",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$9,000/month: $5,000",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "HFE LETTER"
+   },
+   "say": "Apply for your HFE letter. It shows your exact grant before you choose a flat.",
+   "cap": "apply for your *HFE letter*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Apply for your HFE",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "see your exact grant",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SEND THIS",
+    "bld": "hdb"
+   },
+   "say": "Send this to the person you're buying with.",
+   "cap": "*send this* to your partner",
+   "stat": "HDB grant rules. Conditions apply",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Send this to",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "your co-buyer",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

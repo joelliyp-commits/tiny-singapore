@@ -1,0 +1,228 @@
+{
+ "id": "v145",
+ "motion": true,
+ "title": "Refinancing:\n*check the fine print*",
+ "pill": "LOANS",
+ "source": "Typical bank terms",
+ "caption": "Another bank offers 0.3% less, so you want to refinance your $900,000 loan now? 🏦\n\nStill in your lock in? Many banks charge a penalty, often 1.5%: $13,500 on $900,000. Some also claw back the legal subsidy if you leave within a few years.\n\nFind your lock in end date, and compare the total saving against every fee.\n\nNot sure if you're on track? Comment CHECK 👇\n\nTerms vary by bank. Check your loan letter.",
+ "hashtags": "#refinance #homeloan #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "-0.3%"
+   },
+   "say": "Another bank offers you 0.3% less, so you want to refinance your 900,000 dollar loan now.",
+   "cap": "*0.3% less*. switch now?",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Another bank",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "0.3% cheaper",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "switch now?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "FINE PRINT"
+   },
+   "say": "Here's how to check if switching really saves you money.",
+   "cap": "does switching *really save?*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Does switching",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "really save money?",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "$13,500"
+   },
+   "say": "If you're still in your lock in, many banks charge a penalty, often 1.5%. On 900,000, that's 13,500 dollars.",
+   "cap": "lock in penalty: *$13,500*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Lock in penalty ~1.5%",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$13,500",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "FOLLOW",
+    "bld": "hdb"
+   },
+   "say": "Useful so far? Follow for more.",
+   "cap": "useful so far? *follow*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Useful so far?",
+     "x": 540,
+     "y": 360,
+     "s": 104,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Follow for more",
+     "x": 540,
+     "y": 500,
+     "s": 104,
+     "c": "red",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "CLAWBACK",
+    "label": "FEES"
+   },
+   "say": "Some banks also claw back the legal subsidy if you leave within a few years.",
+   "cap": "legal subsidy *clawback*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Legal subsidy",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "may be clawed back",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "LOCK IN END"
+   },
+   "say": "Find your lock in end date, and compare the total saving against every fee before you sign.",
+   "cap": "compare saving vs *every fee*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Find your lock in end",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "saving vs every fee",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "Terms vary by bank",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

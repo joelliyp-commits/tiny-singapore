@@ -1594,238 +1594,238 @@
   },
   {
    "id": "v122",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "296 to 1,716. Should you rush?",
    "pillar": "market",
    "script": "scripts/batchG.md",
    "from_": "Weekly pack 22 Nov 2026 (awaiting Joel's script approval)",
    "batch": "G",
-   "slot": "2026-12-08 18:00"
+   "slot": "2026-12-22 18:00"
   },
   {
    "id": "v123",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "5 years or 10 years?",
    "pillar": "hdb",
    "script": "scripts/batchG.md",
    "from_": "Weekly pack 22 Nov 2026 (awaiting Joel's script approval)",
    "batch": "G",
-   "slot": "2026-12-10 18:00"
+   "slot": "2026-12-24 18:00"
   },
   {
    "id": "v124",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "910 dollars psf for the land alone",
    "pillar": "market",
    "script": "scripts/batchG.md",
    "from_": "Weekly pack 22 Nov 2026 (awaiting Joel's script approval)",
    "batch": "G",
-   "slot": "2026-12-11 18:00"
+   "slot": "2026-12-25 18:00"
   },
   {
    "id": "v125",
    "title": "HDB down, private up",
    "batch": "G",
-   "slot": "2026-12-09 18:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-23 18:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v126",
    "title": "Your loan is tested at 4%",
    "batch": "G",
-   "slot": "2026-12-08 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-22 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v127",
    "title": "30% of your income, not 55%",
    "batch": "G",
-   "slot": "2026-12-12 18:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-26 18:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v128",
    "title": "Buy first, sell later: 6 months",
    "batch": "G",
-   "slot": "2026-12-10 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-24 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v129",
    "title": "Sell within 4 years? Up to 16%",
    "batch": "G",
-   "slot": "2026-12-12 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-26 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v130",
    "title": "Your CPF comes back with interest",
    "batch": "G",
-   "slot": "2026-12-11 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-25 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v131",
    "title": "Your second loan is only 45%",
    "batch": "G",
-   "slot": "2026-12-13 18:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-27 18:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v132",
    "title": "Your lease and your CPF",
    "batch": "G",
-   "slot": "2026-12-13 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-27 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v133",
    "title": "HDB loan or bank loan?",
    "batch": "G",
-   "slot": "2026-12-14 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-28 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v134",
    "title": "Up to 120,000 dollars in grants",
    "batch": "G",
-   "slot": "2026-12-09 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-23 14:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v135",
    "title": "Joint tenancy or tenancy in common?",
    "batch": "G",
-   "slot": "2026-12-14 18:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-28 18:00",
+   "status": "script_approved",
    "script": "scripts/batchG.md"
   },
   {
    "id": "v136",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "Record high. Fewer buyers.",
    "pillar": "market",
    "script": "scripts/batchH.md",
    "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
    "batch": "H",
-   "slot": "2026-12-15 18:00"
+   "slot": "2026-12-29 18:00"
   },
   {
    "id": "v137",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "700,000 dollars more. Or 20,000.",
    "pillar": "market",
    "script": "scripts/batchH.md",
    "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
    "batch": "H",
-   "slot": "2026-12-17 18:00"
+   "slot": "2026-12-31 18:00"
   },
   {
    "id": "v138",
-   "status": "script_pending_approval",
+   "status": "script_approved",
    "title": "940,000 dollars to upgrade",
    "pillar": "upgrader",
    "script": "scripts/batchH.md",
    "from_": "Weekly pack 29 Nov 2026 (awaiting Joel's script approval)",
    "batch": "H",
-   "slot": "2026-12-16 18:00"
+   "slot": "2026-12-30 18:00"
   },
   {
    "id": "v139",
    "title": "Stamp duty on 1.8 million: 59,600",
    "batch": "H",
-   "slot": "2026-12-18 18:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-01 18:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v140",
    "title": "You don't pay it all at once",
    "batch": "H",
-   "slot": "2026-12-16 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-30 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v141",
    "title": "Your age can cut your loan to 55%",
    "batch": "H",
-   "slot": "2026-12-17 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-31 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v142",
    "title": "Your first condo: the cash you really need",
    "batch": "H",
-   "slot": "2026-12-15 14:00",
-   "status": "script_pending_approval",
+   "slot": "2026-12-29 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v143",
    "title": "Downgrading? The 15 month wait is gone",
    "batch": "H",
-   "slot": "2026-12-18 14:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-01 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v144",
    "title": "Using CPF for your HDB loan?",
    "batch": "H",
-   "slot": "2026-12-20 14:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-03 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v145",
    "title": "Refinancing: check the fine print",
    "batch": "H",
-   "slot": "2026-12-21 18:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-04 18:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v146",
    "title": "MOP first, condo later",
    "batch": "H",
-   "slot": "2026-12-19 18:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-02 18:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v147",
    "title": "Renting out? Your interest counts",
    "batch": "H",
-   "slot": "2026-12-20 18:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-03 18:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v148",
    "title": "6 months of buffer",
    "batch": "H",
-   "slot": "2026-12-21 14:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-04 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {
    "id": "v149",
    "title": "Above valuation? That's cash",
    "batch": "H",
-   "slot": "2026-12-19 14:00",
-   "status": "script_pending_approval",
+   "slot": "2027-01-02 14:00",
+   "status": "script_approved",
    "script": "scripts/batchH.md"
   },
   {

@@ -1,0 +1,190 @@
+{
+ "id": "v149",
+ "motion": true,
+ "title": "Above valuation?\n*That's cash*",
+ "pill": "HDB",
+ "source": "HDB resale rules",
+ "caption": "The HDB flat you want is priced $30,000 above valuation? 🏠\n\nYour loan and CPF are based on the valuation, not the price. Anything above valuation, the cash over valuation, must be paid in cash. Grants and loans don't cover it.\n\nCheck recent valuations nearby and set your cash limit before you offer.\n\nNot sure if you're on track? Comment CHECK 👇\n\nHDB resale rules.",
+ "hashtags": "#hdbresale #cov #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "NO",
+    "text": "+$30,000"
+   },
+   "say": "The HDB flat you want is priced 30,000 dollars above its valuation.",
+   "cap": "*$30,000* above valuation",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Priced $30,000",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "above valuation",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "CASH"
+   },
+   "say": "Here's why that 30,000 hits differently, and how to plan for it.",
+   "cap": "why it *hits differently*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Why it hits differently",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and how to plan",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "cpf",
+   "p": {
+    "left": "VALUATION",
+    "label": "CPF"
+   },
+   "say": "Your loan and CPF are based on the valuation, not the price.",
+   "cap": "loan and CPF follow *valuation*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Loan and CPF follow",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "the valuation",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "CASH ONLY"
+   },
+   "say": "So anything above valuation, the cash over valuation, must be paid in cash. Your grants and loan don't cover it.",
+   "cap": "above valuation: *cash only*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Above valuation",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "cash only",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "SET LIMIT",
+    "bld": "hdb"
+   },
+   "say": "Ask your agent for recent valuations nearby, and set your cash limit before you offer.",
+   "cap": "set your *cash limit*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check valuations nearby",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "set your cash limit",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "hdb"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "HDB resale rules",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

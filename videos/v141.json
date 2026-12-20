@@ -1,0 +1,207 @@
+{
+ "id": "v141",
+ "motion": true,
+ "title": "Your age can cut\n*your loan to 55%*",
+ "pill": "LOANS",
+ "source": "MAS LTV rules",
+ "caption": "45, buying a $1.5M condo, and want a 30 year loan? 🏦\n\nIf your loan runs past 65, the bank can lend only 55%, not 75%: $825,000 instead of $1,125,000. That's $300,000 more upfront, and at least 10% in cash.\n\nCheck your loan end age before you choose the tenure.\n\nNot sure if you're on track? Comment CHECK 👇\n\nMAS LTV rules, first loan. Bank assessment applies.",
+ "hashtags": "#homeloan #ltv #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "lease",
+   "p": {
+    "yrs": "AGE 45"
+   },
+   "say": "You're 45, buying a 1.5 million dollar condo, and you want a 30 year loan.",
+   "cap": "*45*, *$1.5M*, *30 years*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Age 45",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "$1.5M condo",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "30 year loan?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "AGE RULE"
+   },
+   "say": "Here's the age rule that can cut your loan, and how to plan around it.",
+   "cap": "the *age rule*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "The age rule",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "that cuts your loan",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bars",
+   "p": {
+    "vals": [
+     1125,
+     825
+    ],
+    "labels": [
+     "75%",
+     "55%"
+    ],
+    "cols": [
+     2908253,
+     14710863
+    ]
+   },
+   "say": "If your loan runs past age 65, the bank can lend only 55%, not 75%. That's 825,000 instead of 1,125,000.",
+   "cap": "past 65: only *55%*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Past age 65",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "55%, not 75%",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "+$300,000"
+   },
+   "say": "So you need 300,000 dollars more upfront, and at least 10% in cash.",
+   "cap": "*$300,000* more upfront",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "$300,000 more upfront",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "10% in cash",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "red",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "END AGE"
+   },
+   "say": "Check your loan end age before you choose the tenure. A shorter tenure, or a younger co-borrower, can change it.",
+   "cap": "check your *loan end age*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check your end age",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "shorter tenure helps",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "CHECK",
+    "bld": "condo"
+   },
+   "say": "Not sure if you're on track? Comment CHECK.",
+   "cap": "comment *CHECK*",
+   "stat": "MAS LTV rules, first loan",
+   "draw": [
+    {
+     "k": "t",
+     "t": "On track?",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "Comment CHECK",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

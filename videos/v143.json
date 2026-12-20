@@ -1,0 +1,200 @@
+{
+ "id": "v143",
+ "motion": true,
+ "title": "Downgrading?\n*The 15 month wait is gone*",
+ "pill": "HDB",
+ "source": "HDB; EdgeProp",
+ "caption": "Sold your condo and want an HDB resale flat? Until July, you'd have waited 15 months 🏠\n\nSince 27 July 2026, private owners no longer need to wait 15 months to buy a resale flat. You can line up your sale and your flat together. Other HDB conditions still apply.\n\nCheck your eligibility on the HDB Flat Portal first.\n\nComment your flat type and town 👇\n\nHDB announcement, 27 July 2026.",
+ "hashtags": "#hdbresale #downgrade #singaporeproperty #propertysg #sgproperty #tinysingapore",
+ "style": "board",
+ "lines": [
+  {
+   "tpl": "rent",
+   "p": {
+    "cal": "15 MONTHS"
+   },
+   "say": "You sold your condo and want an HDB resale flat. Until July, you'd have waited 15 months.",
+   "cap": "until July: *15 months*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sold your condo",
+     "x": 540,
+     "y": 320,
+     "s": 90,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "want HDB resale",
+     "x": 540,
+     "y": 440,
+     "s": 84,
+     "c": "ink",
+     "at": 1.4
+    },
+    {
+     "k": "t",
+     "t": "wait 15 months?",
+     "x": 540,
+     "y": 570,
+     "s": 92,
+     "c": "red",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "tpl": "hesitate",
+   "p": {
+    "text": "CHANGED"
+   },
+   "say": "Here's what changed, and what to check before you sell.",
+   "cap": "what *changed*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "What changed",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "and what to check",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "gov",
+   "p": {
+    "text": "NO WAIT"
+   },
+   "say": "Since 27 July 2026, private owners no longer need to wait 15 months to buy a resale flat.",
+   "cap": "since 27 July: *no wait*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Since 27 July 2026",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "the wait is gone",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "signpost",
+   "p": {
+    "a": "SELL CONDO",
+    "b": "BUY HDB",
+    "l": "condo",
+    "r": "hdb"
+   },
+   "say": "You can line up your sale and your flat purchase together. Other HDB conditions still apply.",
+   "cap": "line up *both together*",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Sell and buy together",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "other rules apply",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "bank",
+   "p": {
+    "stamp": "OK",
+    "text": "CHECK FIRST"
+   },
+   "say": "Check your eligibility on the HDB Flat Portal before you put your condo on the market.",
+   "cap": "check *eligibility* first",
+   "stat": "",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Check eligibility",
+     "x": 540,
+     "y": 350,
+     "s": 92,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "before you list",
+     "x": 540,
+     "y": 480,
+     "s": 84,
+     "c": "teal",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "tpl": "tag",
+   "p": {
+    "text": "TELL US",
+    "bld": "hdb"
+   },
+   "say": "Comment your flat type and town. We'll tell you which path fits you.",
+   "cap": "comment your *flat type and town*",
+   "stat": "HDB announcement, 27 July 2026",
+   "draw": [
+    {
+     "k": "t",
+     "t": "Comment your",
+     "x": 540,
+     "y": 370,
+     "s": 100,
+     "c": "ink",
+     "at": 0.1
+    },
+    {
+     "k": "t",
+     "t": "flat type + town",
+     "x": 540,
+     "y": 510,
+     "s": 100,
+     "c": "red",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}
