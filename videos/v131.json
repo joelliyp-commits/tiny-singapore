@@ -14,12 +14,12 @@
     "l": {
      "type": "hdb",
      "label": "LOAN 1",
-     "price": "ONGOING"
+     "price": "LOAN"
     },
     "r": {
      "type": "condo",
      "label": "$1.2M",
-     "price": "45% LOAN"
+     "price": "45%"
     }
    },
    "say": "You still have a home loan, and you want a 1.2 million dollar investment condo.",
