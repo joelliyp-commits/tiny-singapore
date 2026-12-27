@@ -1488,7 +1488,7 @@
    "id": "v114",
    "status": "video_approved",
    "title": "40 applicants. 1 flat.",
-   "pillar": "hdb",
+   "pillar": "selling",
    "script": "scripts/batchF.md",
    "from_": "Weekly pack 15 Nov 2026 (awaiting Joel's script approval)",
    "batch": "F",
@@ -1606,7 +1606,7 @@
    "id": "v123",
    "status": "script_approved",
    "title": "5 years or 10 years?",
-   "pillar": "hdb",
+   "pillar": "selling",
    "script": "scripts/batchG.md",
    "from_": "Weekly pack 22 Nov 2026 (awaiting Joel's script approval)",
    "batch": "G",
@@ -1899,6 +1899,30 @@
    "pillar": "policy",
    "script": "scripts/news_2026-12-20.md",
    "from_": "Weekly pack 20 Dec 2026"
+  },
+  {
+   "id": "v159",
+   "status": "idea",
+   "title": "30 launches. Not a discount.",
+   "pillar": "market",
+   "script": "scripts/news_2026-12-27.md",
+   "from_": "Weekly pack 27 Dec 2026"
+  },
+  {
+   "id": "v160",
+   "status": "idea",
+   "title": "18,900 flats. Same MOP year.",
+   "pillar": "selling",
+   "script": "scripts/news_2026-12-27.md",
+   "from_": "Weekly pack 27 Dec 2026"
+  },
+  {
+   "id": "v161",
+   "status": "idea",
+   "title": "1.07 to 1.42.",
+   "pillar": "financing",
+   "script": "scripts/news_2026-12-27.md",
+   "from_": "Weekly pack 27 Dec 2026"
   }
  ],
  "cta_system": {

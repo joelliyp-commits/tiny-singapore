@@ -1,0 +1,35 @@
+import json
+S = {
+"2026-12-28_1": {"style":"map","tag":"NEW MRT STATIONS · 26 DEC 2026","hook":"Three new stations. <em>Is the premium still ahead?</em>",
+ "map":{"height":440,"lines":[
+   {"name":"Thomson East Coast Line","color":"#a5713a","points":[[4,72],[46,72],[80,72]],
+    "stations":[{"name":"Bedok South","x":46,"y":72},{"name":"Sungei Bedok","x":80,"y":72,"dy":46}]},
+   {"name":"Downtown Line","color":"#3b6fd8","points":[[66,8],[73,38],[80,72]],
+    "stations":[{"name":"Xilin","x":73,"y":38,"dx":-70,"dy":8}]}],
+  "pins":[]},
+ "take":"Sungei Bedok links both lines. Over 240,000 households live within a 10 minute walk of a TEL station.",
+ "sources":"Sources: LTA (Nov 2026), Mothership (Dec 2026)"},
+"2026-12-29_1": {"style":"chart","tag":"HOME LOANS · 3 MONTH SORA","hook":"Floating rates <em>have crept up</em> since June",
+ "chart":{"type":"line","labels":["Jun 2026","Sep 2026","Nov 2026","Early Dec"],"series":[{"name":"3 month compounded SORA","values":[1.07,1.20,1.34,1.42]}],"unit":"%","dp":2,"highlight":3,"labelAll":True,"min":1.0,"max":1.5},
+ "take":"Two year fixed packages are up too, from about 1.45% in June.","sources":"Sources: EdgeProp, Ohmyhome, Stacked (2026)"},
+"2026-12-30_1": {"style":"chart","video":True,"tag":"HDB · MINIMUM OCCUPATION PERIOD","hook":"<em>About 18,900 flats</em> reach MOP in 2027",
+ "chart":{"type":"bar","labels":["2025","2026","2027"],"series":[{"name":"HDB flats reaching their 5 year MOP","values":[6973,13484,18939]}],"dp":0,"highlight":2,"labelAll":True,"min":0},
+ "take":"About 40% more than 2026. More choice for buyers, more competition for sellers.","sources":"Sources: Stacked, EdgeProp, AsiaOne (2026)"},
+"2026-12-31_1": {"style":"table","tag":"CONDO RESALE · NOVEMBER 2026","hook":"Condo resale prices <em>dipped 0.6%</em>",
+ "columns":["Region","Nov vs Oct","Vs a year ago"],"highlight_col":1,
+ "rows":[["All condos","-0.6%","+2.3%"],["Prime (CCR)","-3.7%","-0.3%"],["City fringe (RCR)","+0.3%","+2.2%"],["Suburbs (OCR)","+1.2%","+3.8%"]],
+ "take":"About 913 resales in November, 4.6% fewer than October. The dip came from the prime districts.","sources":"Sources: SRX, 99.co (Dec 2026)"},
+"2027-01-01_1": {"style":"carousel","tag":"2027 OUTLOOK · NEW LAUNCHES","sources":"Sources: Business Times, EdgeProp, Stacked (Dec 2026)","slides":[
+  {"style":"text","hook":"2027: <em>about 30 launches</em> on the way","paras":["Around 30 new projects could launch next year.","About 6,800 new homes were launched in 2026.","Will more choice mean lower prices?"]},
+  {"style":"card","hook":"The numbers <em>analysts expect</em>","stats":[{"num":"~30","dir":"gold","label":"Projects that could<br>launch in 2027"},{"num":"2 to 4%","dir":"up","label":"Forecast private<br>price growth, 2027"}],"take":"Roughly double the homes launched in 2026."},
+  {"style":"checklist","hook":"What it means <em>for buyers</em>","items":["More than half in the suburbs<small>Most new supply is outside the city</small>","Five ECs, nearly 2,000 homes<small>More choice for HDB upgraders</small>","Record land prices in places<small>New launches usually price off land cost</small>"]},
+  {"style":"text","hook":"More choice, <em>not a discount</em>","paras":["Waiting gives you options. It does not promise a lower price.","Shortlist early and compare each launch with resale nearby.","Send me your budget and area. I will show you which 2027 launches fit."]}]},
+"2027-01-02_1": {"style":"mythfact","tag":"RENTAL MARKET · NOVEMBER 2026","hook":"Fewer leases. <em>Are rents falling?</em>",
+ "myth":"Fewer condos were rented out in November, so rents must be falling.",
+ "fact":"Condo leases fell 11.9% from October, yet rents rose 0.2% and are 2.9% higher than a year ago.",
+ "take":"Price your unit on recent leases in your project, not on monthly volume.","sources":"Sources: SRX, 99.co (Dec 2026)"},
+"2027-01-02_2": {"style":"checklist","tag":"OWNER TIP","hook":"Upgrading <em>without spending more</em>",
+ "items":["Bigger<small>More space for the same money</small>","More central<small>A wider pool of future buyers</small>","Freehold<small>For owners holding very long term</small>","Younger lease<small>Old to new: the most overlooked</small>"],
+ "take":"Same budget, four upgrades. Which fits you?","sources":""},
+}
+for k,v in S.items(): json.dump(v,open(k+'.json','w'),ensure_ascii=False)
